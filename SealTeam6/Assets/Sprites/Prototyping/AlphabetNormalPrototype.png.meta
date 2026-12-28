@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 932f24b4a3d1fc0489a8fac3f4a40d68
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 928621238385782793
+    second: AlphabetNormalPrototype_0
+  - first:
+      213: 8374794791803842098
+    second: AlphabetNormalPrototype_1
+  - first:
+      213: -7085430301032869241
+    second: AlphabetNormalPrototype_2
+  - first:
+      213: -5363970592132692586
+    second: AlphabetNormalPrototype_3
+  - first:
+      213: 9185808056848186944
+    second: AlphabetNormalPrototype_4
+  - first:
+      213: -1167733078517281858
+    second: AlphabetNormalPrototype_5
+  - first:
+      213: -5369900919690051729
+    second: AlphabetNormalPrototype_6
+  - first:
+      213: 578606832084855751
+    second: AlphabetNormalPrototype_7
+  - first:
+      213: -4482651407214854657
+    second: AlphabetNormalPrototype_8
+  - first:
+      213: -6237523215324162941
+    second: AlphabetNormalPrototype_9
+  - first:
+      213: -3227763635962434452
+    second: AlphabetNormalPrototype_10
+  - first:
+      213: 5896154505525073597
+    second: AlphabetNormalPrototype_11
+  - first:
+      213: 6683101139372056093
+    second: AlphabetNormalPrototype_12
+  - first:
+      213: -155503243384630502
+    second: AlphabetNormalPrototype_13
+  - first:
+      213: 5440247141689882901
+    second: AlphabetNormalPrototype_14
+  - first:
+      213: -3036762052639412550
+    second: AlphabetNormalPrototype_15
+  - first:
+      213: -2106899532052692633
+    second: AlphabetNormalPrototype_16
+  - first:
+      213: 7241719767255620610
+    second: AlphabetNormalPrototype_17
+  - first:
+      213: -4537736084458576642
+    second: AlphabetNormalPrototype_18
+  - first:
+      213: 6854342718068516125
+    second: AlphabetNormalPrototype_19
+  - first:
+      213: -3738588474545200248
+    second: AlphabetNormalPrototype_20
+  - first:
+      213: 8137911171026926021
+    second: AlphabetNormalPrototype_21
+  - first:
+      213: -1805139663462118131
+    second: AlphabetNormalPrototype_22
+  - first:
+      213: -2330393856860594959
+    second: AlphabetNormalPrototype_23
+  - first:
+      213: -6533891265283423919
+    second: AlphabetNormalPrototype_24
+  - first:
+      213: -6996116208766403123
+    second: AlphabetNormalPrototype_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_0
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 682
+        width: 117
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9003ed4a81023ec00800000000000000
+      internalID: 928621238385782793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_1
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 682
+        width: 85
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e6248dd7f393470800000000000000
+      internalID: 8374794791803842098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_2
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 679
+        width: 86
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78295227eae7bad90800000000000000
+      internalID: -7085430301032869241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_3
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 682
+        width: 99
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6950a4e7a295f85b0800000000000000
+      internalID: -5363970592132692586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_4
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 682
+        width: 67
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e7b5b52cb8a7f70800000000000000
+      internalID: 9185808056848186944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_5
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 682
+        width: 67
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb0186b3f06bcfe0800000000000000
+      internalID: -1167733078517281858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_6
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 679
+        width: 117
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fb4d280974a75b0800000000000000
+      internalID: -5369900919690051729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_7
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 497
+        width: 101
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb280329df970800800000000000000
+      internalID: 578606832084855751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_8
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 497
+        width: 32
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdbd059b4c6ac1c0800000000000000
+      internalID: -4482651407214854657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 494
+        width: 69
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384d958feaddf69a0800000000000000
+      internalID: -6237523215324162941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_10
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 497
+        width: 105
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c2983131ea433d0800000000000000
+      internalID: -3227763635962434452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_11
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 497
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db614aa984953d150800000000000000
+      internalID: 5896154505525073597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_12
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 497
+        width: 138
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e9742e3152fbc50800000000000000
+      internalID: 6683101139372056093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_13
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 497
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1353a0cf9a87ddf0800000000000000
+      internalID: -155503243384630502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_14
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 309
+        width: 124
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51972c2a3f3af7b40800000000000000
+      internalID: 5440247141689882901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_15
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 312
+        width: 87
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abeaa09a0014bd5d0800000000000000
+      internalID: -3036762052639412550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_16
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 305
+        width: 127
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7610096d90ac2c2e0800000000000000
+      internalID: -2106899532052692633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_17
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 312
+        width: 94
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c123292c1cf7460800000000000000
+      internalID: 7241719767255620610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_18
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 309
+        width: 84
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4ef59b219b601c0800000000000000
+      internalID: -4537736084458576642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_19
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 312
+        width: 79
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15624fd2648f1f50800000000000000
+      internalID: 6854342718068516125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_20
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 309
+        width: 98
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8832d5d179ddd1cc0800000000000000
+      internalID: -3738588474545200248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_21
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 127
+        width: 117
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c93eb2f71bafe070800000000000000
+      internalID: 8137911171026926021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_22
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 127
+        width: 166
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d4f554a0bd2f6e0800000000000000
+      internalID: -1805139663462118131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_23
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 127
+        width: 118
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc52175227c8afd0800000000000000
+      internalID: -2330393856860594959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_24
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 127
+        width: 110
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15101c32384f255a0800000000000000
+      internalID: -6533891265283423919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetNormalPrototype_25
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 127
+        width: 102
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd3029006dc8ee90800000000000000
+      internalID: -6996116208766403123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AlphabetNormalPrototype_0: 928621238385782793
+      AlphabetNormalPrototype_1: 8374794791803842098
+      AlphabetNormalPrototype_10: -3227763635962434452
+      AlphabetNormalPrototype_11: 5896154505525073597
+      AlphabetNormalPrototype_12: 6683101139372056093
+      AlphabetNormalPrototype_13: -155503243384630502
+      AlphabetNormalPrototype_14: 5440247141689882901
+      AlphabetNormalPrototype_15: -3036762052639412550
+      AlphabetNormalPrototype_16: -2106899532052692633
+      AlphabetNormalPrototype_17: 7241719767255620610
+      AlphabetNormalPrototype_18: -4537736084458576642
+      AlphabetNormalPrototype_19: 6854342718068516125
+      AlphabetNormalPrototype_2: -7085430301032869241
+      AlphabetNormalPrototype_20: -3738588474545200248
+      AlphabetNormalPrototype_21: 8137911171026926021
+      AlphabetNormalPrototype_22: -1805139663462118131
+      AlphabetNormalPrototype_23: -2330393856860594959
+      AlphabetNormalPrototype_24: -6533891265283423919
+      AlphabetNormalPrototype_25: -6996116208766403123
+      AlphabetNormalPrototype_3: -5363970592132692586
+      AlphabetNormalPrototype_4: 9185808056848186944
+      AlphabetNormalPrototype_5: -1167733078517281858
+      AlphabetNormalPrototype_6: -5369900919690051729
+      AlphabetNormalPrototype_7: 578606832084855751
+      AlphabetNormalPrototype_8: -4482651407214854657
+      AlphabetNormalPrototype_9: -6237523215324162941
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
