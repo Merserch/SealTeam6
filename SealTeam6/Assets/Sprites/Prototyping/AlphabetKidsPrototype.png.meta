@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 49792454b764f5346870a7bb77362566
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8313418545158673787
+    second: AlphabetKidsPrototype_0
+  - first:
+      213: 560771554667428089
+    second: AlphabetKidsPrototype_1
+  - first:
+      213: -4677981526379230242
+    second: AlphabetKidsPrototype_2
+  - first:
+      213: 1628385629906360027
+    second: AlphabetKidsPrototype_3
+  - first:
+      213: -8377327873688561788
+    second: AlphabetKidsPrototype_4
+  - first:
+      213: 1921612281917686529
+    second: AlphabetKidsPrototype_5
+  - first:
+      213: -6978123805103457898
+    second: AlphabetKidsPrototype_6
+  - first:
+      213: 67203074388028435
+    second: AlphabetKidsPrototype_7
+  - first:
+      213: 6135525648407867797
+    second: AlphabetKidsPrototype_8
+  - first:
+      213: 2376433027546427710
+    second: AlphabetKidsPrototype_9
+  - first:
+      213: 6437548694528836404
+    second: AlphabetKidsPrototype_10
+  - first:
+      213: -4059864897438703557
+    second: AlphabetKidsPrototype_11
+  - first:
+      213: 1199376592074024180
+    second: AlphabetKidsPrototype_12
+  - first:
+      213: -3497303870144881286
+    second: AlphabetKidsPrototype_13
+  - first:
+      213: 4701463527726472724
+    second: AlphabetKidsPrototype_14
+  - first:
+      213: 3762866332929920887
+    second: AlphabetKidsPrototype_15
+  - first:
+      213: -7318742005747687604
+    second: AlphabetKidsPrototype_16
+  - first:
+      213: 5664466063879115448
+    second: AlphabetKidsPrototype_17
+  - first:
+      213: 7701834742495906398
+    second: AlphabetKidsPrototype_18
+  - first:
+      213: 7884622175709297813
+    second: AlphabetKidsPrototype_19
+  - first:
+      213: 7910673940482196733
+    second: AlphabetKidsPrototype_20
+  - first:
+      213: 4158870103152837899
+    second: AlphabetKidsPrototype_21
+  - first:
+      213: -8095496097914263612
+    second: AlphabetKidsPrototype_22
+  - first:
+      213: 7000701603375805409
+    second: AlphabetKidsPrototype_23
+  - first:
+      213: -4860271867199923763
+    second: AlphabetKidsPrototype_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 379
+        width: 74
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a2caa21edc0ac80800000000000000
+      internalID: -8313418545158673787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 387
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8781402c248c700800000000000000
+      internalID: 560771554667428089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 374
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb83563698741fb0800000000000000
+      internalID: -4677981526379230242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_3
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 387
+        width: 81
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd65be35a10399610800000000000000
+      internalID: 1628385629906360027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_4
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 379
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48790d11fa0cdbb80800000000000000
+      internalID: -8377327873688561788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_5
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 379
+        width: 79
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1034bb37030faaa10800000000000000
+      internalID: 1921612281917686529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_6
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 384
+        width: 80
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6997c16fe59b82f90800000000000000
+      internalID: -6978123805103457898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c66b017d0cee000800000000000000
+      internalID: 67203074388028435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 259
+        width: 74
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59136afd114c52550800000000000000
+      internalID: 6135525648407867797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 281
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3139676f39caf020800000000000000
+      internalID: 2376433027546427710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_10
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 259
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433cba91e64c65950800000000000000
+      internalID: 6437548694528836404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_11
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 251
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30a618c26678a7c0800000000000000
+      internalID: -4059864897438703557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_12
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 254
+        width: 169
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4ad7ae7aa05a010800000000000000
+      internalID: 1199376592074024180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_13
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 267
+        width: 77
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d5a6cd8a4177fc0800000000000000
+      internalID: -3497303870144881286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 82
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e57964b24fe3140800000000000000
+      internalID: 4701463527726472724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 139
+        width: 82
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f80974ef2683430800000000000000
+      internalID: 3762866332929920887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_16
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 139
+        width: 82
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fdda01cea9e6a90800000000000000
+      internalID: -7318742005747687604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_17
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 139
+        width: 81
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b215cb9fd93c9e40800000000000000
+      internalID: 5664466063879115448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_18
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 128
+        width: 84
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a0b3964e962ea60800000000000000
+      internalID: 7701834742495906398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_19
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 123
+        width: 84
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cf153281ecb6d60800000000000000
+      internalID: 7884622175709297813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_20
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 7
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4816c490c58cd60800000000000000
+      internalID: 7910673940482196733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_21
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 11
+        width: 111
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05ca6df25647b930800000000000000
+      internalID: 4158870103152837899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_22
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 11
+        width: 82
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c76243d03507af80800000000000000
+      internalID: -8095496097914263612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_23
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 11
+        width: 87
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3f8b7540d772160800000000000000
+      internalID: 7000701603375805409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AlphabetKidsPrototype_24
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 0
+        width: 181
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc959b3dc78dc8cb0800000000000000
+      internalID: -4860271867199923763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AlphabetKidsPrototype_0: -8313418545158673787
+      AlphabetKidsPrototype_1: 560771554667428089
+      AlphabetKidsPrototype_10: 6437548694528836404
+      AlphabetKidsPrototype_11: -4059864897438703557
+      AlphabetKidsPrototype_12: 1199376592074024180
+      AlphabetKidsPrototype_13: -3497303870144881286
+      AlphabetKidsPrototype_14: 4701463527726472724
+      AlphabetKidsPrototype_15: 3762866332929920887
+      AlphabetKidsPrototype_16: -7318742005747687604
+      AlphabetKidsPrototype_17: 5664466063879115448
+      AlphabetKidsPrototype_18: 7701834742495906398
+      AlphabetKidsPrototype_19: 7884622175709297813
+      AlphabetKidsPrototype_2: -4677981526379230242
+      AlphabetKidsPrototype_20: 7910673940482196733
+      AlphabetKidsPrototype_21: 4158870103152837899
+      AlphabetKidsPrototype_22: -8095496097914263612
+      AlphabetKidsPrototype_23: 7000701603375805409
+      AlphabetKidsPrototype_24: -4860271867199923763
+      AlphabetKidsPrototype_3: 1628385629906360027
+      AlphabetKidsPrototype_4: -8377327873688561788
+      AlphabetKidsPrototype_5: 1921612281917686529
+      AlphabetKidsPrototype_6: -6978123805103457898
+      AlphabetKidsPrototype_7: 67203074388028435
+      AlphabetKidsPrototype_8: 6135525648407867797
+      AlphabetKidsPrototype_9: 2376433027546427710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
