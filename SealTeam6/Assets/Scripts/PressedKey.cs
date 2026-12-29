@@ -149,12 +149,23 @@ public class PressedKey : MonoBehaviour
     void BugCheck()
     {
         Collider2D[] hits = Physics2D.OverlapBoxAll(colider.transform.position, colider.size, 0f, enemyLayer);
-        UnityEngine.Debug.Log("Found " + hits.Length + " bug(s)!");
+        //UnityEngine.Debug.Log("Found " + hits.Length + " bug(s)!");
         foreach (Collider2D hit in hits)
         {
-            AntAI defaultAntAiScript = hit.GetComponent<AntAI>();
-            defaultAntAiScript.OnSquish();
+            UnityEngine.Debug.Log(hit.gameObject.name);
 
+            if (hit.gameObject.name == "BugPrefab(Clone)")
+            {
+                
+                AntAI defaultAntAiScript = hit.GetComponent<AntAI>();
+                defaultAntAiScript.OnSquish();
+            }
+            else if (hit.gameObject.name == "ArmourBugPrefab(Clone)")
+            {
+                ArmourAntAI armouredAntAiScript = hit.GetComponent<ArmourAntAI>();
+                armouredAntAiScript.OnSquish();
+            }
+            
         }
     }
 }

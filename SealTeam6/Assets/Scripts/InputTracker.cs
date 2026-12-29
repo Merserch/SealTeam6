@@ -28,7 +28,7 @@ public class InputTracker : MonoBehaviour
             //if the key pressed matches any of the keys in the arraylist, do a debug log and trigger their function
             if (Keyboard.current[keyScript.keyTrigger].wasPressedThisFrame)
             {
-                Debug.Log("you pressed " + keyScript.keyTrigger);
+                //Debug.Log("you pressed " + keyScript.keyTrigger);
                 keyScript.SpawnCrusher();
             }
         }

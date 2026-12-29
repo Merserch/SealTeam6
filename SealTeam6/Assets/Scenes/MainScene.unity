@@ -1467,7 +1467,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 687fac2fdf3adeb44b1e57d47172d781, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RoundController
-  audioScript: {fileID: 0}
+  audioScript: {fileID: 1659671822}
   bugs: []
   spawnLocations:
   - {fileID: 1978020309}
@@ -1486,29 +1486,26 @@ MonoBehaviour:
   - {fileID: 13360603}
   - {fileID: 1184262614}
   defaultBug: {fileID: 2867178974206813775, guid: 4f9c9fefe587a8f4ab5279a710254242, type: 3}
-  armourBug: {fileID: 2867178974206813775, guid: 4f9c9fefe587a8f4ab5279a710254242, type: 3}
+  armourBug: {fileID: 5196418675050636224, guid: d9326679f696bf240a68af18386d9740, type: 3}
   gameStateScript: {fileID: 934604346}
   numberOfWavesRoundOne: 3
   minTimeBetweenWavesRoundOne: 2
   maxTimeBetweenWavesRoundOne: 3
-  bugInWavesRoundOne: 4
   maxNumberOfKeysBrokenRoundOne: 5
-  percentOfSpawningDefaultBugRoundOne: 10
-  percentOfSpawningArmourBugRoundOne: 0
+  numberOfDefaultBugsPerWaveRoundOne: 4
+  numberOfArmourBugsPerWaveRoundOne: 2
   numberOfWavesRoundTwo: 5
   minTimeBetweenWavesRoundTwo: 3
   maxTimeBetweenWavesRoundTwo: 4
-  bugInWavesRoundTwo: 4
   maxNumberOfKeysBrokenRoundTwo: 5
-  percentOfSpawningDefaultBugRoundTwo: 8
-  percentOfSpawningArmourBugRoundTwo: 2
+  numberOfDefaultBugsPerWaveRoundTwo: 3
+  numberOfArmourBugsPerWaveRoundTwo: 2
   numberOfWavesRoundThree: 5
   minTimeBetweenWavesRoundThree: 5
   maxTimeBetweenWavesRoundThree: 6
-  bugInWavesRoundThree: 8
   maxNumberOfKeysBrokenRoundThree: 5
-  percentOfSpawningDefaultBugRoundThree: 5
-  percentOfSpawningArmourBugRoundThree: 5
+  numberOfDefaultBugsPerWaveRoundThree: 0
+  numberOfArmourBugsPerWaveRoundThree: 0
 --- !u!1 &271289738
 GameObject:
   m_ObjectHideFlags: 0
@@ -6420,6 +6417,17 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1659671822 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7158160188245238539, guid: 4b633d10284e2d147ac91cc97c918152, type: 3}
+  m_PrefabInstance: {fileID: 640267429}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1b7e13f388a2a3468cc85e6c433e9b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
 --- !u!4 &1659671823 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7635418668718719278, guid: 4b633d10284e2d147ac91cc97c918152, type: 3}
