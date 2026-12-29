@@ -105,11 +105,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93390eebefba9e8479cdaa39c356f08a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressedKey
-  fallingTime: 0.28
-  pauseTime: 1.53
-  retractTime: 1
+  fallingTime: 0.2
+  pauseTime: 0.8
+  retractTime: 0.3
   pressedSize: 0.27
-  unpressedSize: 1
+  unpressedSize: 0.75
   startingTransparency: 0
   enemyLayer:
     serializedVersion: 2

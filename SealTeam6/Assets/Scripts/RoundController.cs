@@ -2,27 +2,25 @@ using System.Collections.Generic;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using Unity.VisualScripting;
 
 public class RoundController : MonoBehaviour
 {
-    
-    //the ui slider
-    public Slider numberOfBugSlider;
-
-    //time between bug spawns
-    public float spawnRate;
 
     //list and arraylist
-    public List<GameObject> defaultBugs;
+    [Header("List of all bugs")]
+    public List<GameObject> bugs;
+
+    [Header("Bug Spawn Locations")]
     public GameObject[] spawnLocations;
 
     //prefabs
-    public GameObject bugPregab;
-
-    //timer
-    private float t = 0;
+    [Header("Bug Prefabs")]
+    public GameObject defaultBug;
+    public GameObject armourBug;
 
     //the script for gamestate
+    [Header("GameState Script")]
     public GameState gameStateScript;
 
     //this will change based on the values set in gamestate
@@ -80,13 +78,14 @@ public class RoundController : MonoBehaviour
     {
         timeSinceLastWave += Time.deltaTime;
 
-        if (timeSinceLastWave >= timeUntilNextWave)
+        if (timeSinceLastWave >= timeUntilNextWave && currentWave < numberOfWaves + 1)
         {
             currentWave++;
-
-            if (currentWave == numberOfWaves + 1)
+            Debug.Log(currentWave);
+            if (currentWave >= numberOfWaves + 1)
             {
                 //dont spawn anymore waves, if there are no more bugs, enter transition gamestate
+                Debug.Log("no more spawning bugs");
             }
             else
             {
@@ -95,31 +94,26 @@ public class RoundController : MonoBehaviour
             }
         }
 
-
-        //if the space is null (meaning the bug has been destroyed) remove that slot
-        for (int i = defaultBugs.Count - 1; i >= 0; --i)
+        //if the waves are complete and all bugs are dead, go to transitional page
+        if (currentWave > numberOfWaves)
         {
-            if (defaultBugs[i] == null)
+            if (bugs.Count == 0) //all bugs have been destroyed
             {
-                defaultBugs.Remove(defaultBugs[i]);
+                Debug.Log("all bugs are dead");
+                gameStateScript.currentGameState = GameState.GameStates.transition;
+                gameStateScript.OnGameStateSwitch();
             }
         }
 
-        numberOfBugSlider.value = defaultBugs.Count;
 
-        
-        t += Time.deltaTime;
-        if (t > spawnRate)
+        //if the space is null (meaning the bug has been destroyed) remove that slot
+        for (int i = bugs.Count - 1; i >= 0; --i)
         {
-            //choose a random spawn location
-            
-            t = 0;
-        }
-
-        if (defaultBugs.Count >= numberOfBugSlider.value)
-        {
-            //switch gamestate script to failstate
-        }
+            if (bugs[i] == null)
+            {
+                bugs.Remove(bugs[i]);
+            }
+        }  
     }
 
     public void OnRoundStart() //sets the conditions for the round
@@ -140,6 +134,7 @@ public class RoundController : MonoBehaviour
                 percentOfSpawningArmourBug = percentOfSpawningArmourBugRoundOne; //armour bug
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
+                currentWave = 0; //reset wave counter
 
                 break;
 
@@ -154,6 +149,7 @@ public class RoundController : MonoBehaviour
                 percentOfSpawningArmourBug = percentOfSpawningArmourBugRoundTwo; //armour bug
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
+                currentWave = 0; //reset wave counter
 
                 break;
 
@@ -168,6 +164,7 @@ public class RoundController : MonoBehaviour
                 percentOfSpawningArmourBug = percentOfSpawningArmourBugRoundThree; //armour bug
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
+                currentWave = 0; //reset wave counter
 
                 break;
         }
@@ -180,15 +177,13 @@ public class RoundController : MonoBehaviour
         for (int i = 0; i < bugInWaves; i++)
         {
             int spawnPos = Random.Range(0, spawnLocations.Length);
-            GameObject spawnedBug = Instantiate(bugPregab, spawnLocations[spawnPos].transform.position, Quaternion.identity);
-            defaultBugs.Add(spawnedBug);
+            GameObject spawnedBug = Instantiate(defaultBug, spawnLocations[spawnPos].transform.position, Quaternion.identity);
+            bugs.Add(spawnedBug);
 
             // bugs spawned per wave / time to next wave (-0.5 to give a breather until the next wave) = the delay between bug spawns
-            yield return new WaitForSeconds(bugInWaves / (timeUntilNextWave - 0.5f));
+            yield return new WaitForSeconds((timeUntilNextWave - 0.5f) / bugInWaves);
            
         }
-
-        
         yield return null;
 
     }

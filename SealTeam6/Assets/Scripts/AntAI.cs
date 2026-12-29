@@ -25,7 +25,7 @@ public class AntAI : MonoBehaviour
         
         if (Vector2.Distance(transform.position, moveToPoint) < 0.1 && currentBugState == bugState.walking)
         {
-            Debug.Log("bug has reached destination");
+            //Debug.Log("bug has reached destination");
             //idle for a bit then switch back to walking
             currentBugState = bugState.idle;
             OnBugStateSwitch();
@@ -66,11 +66,11 @@ public class AntAI : MonoBehaviour
             case bugState.walking:
                 //select where it will move to
                 moveToPoint = ChooseRandomPoint(moveToPoint);
-                Debug.Log("bug is walking");
+                //Debug.Log("bug is walking");
                 break;
             case bugState.idle:
                 //wait a few seconds
-                Debug.Log("bug is idle");
+                //Debug.Log("bug is idle");
                 StartCoroutine(pauseMovment());
                 break;
             
@@ -111,7 +111,7 @@ public class AntAI : MonoBehaviour
 
     public IEnumerator pauseMovment()
     {
-        Debug.Log("idle timer started");
+        //Debug.Log("idle timer started");
         yield return new WaitForSeconds(idleTime);
         
         //change state
@@ -119,7 +119,7 @@ public class AntAI : MonoBehaviour
         OnBugStateSwitch();
 
         //debug for clearity
-        Debug.Log("idle timer ended");
+        //Debug.Log("idle timer ended");
         yield return null;
     }
 

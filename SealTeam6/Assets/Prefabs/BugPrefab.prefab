@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6710978388883721089, guid: 625368537622bd54cb50e55759cc8ece, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b1de2c5bec965244a27f3db6aeb3df8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AntAI
-  baseSpeed: 2
+  baseSpeed: 3
   idleTime: 2
 --- !u!61 &3770915665055687530
 BoxCollider2D:

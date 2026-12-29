@@ -63,9 +63,22 @@ public class GameState : MonoBehaviour
                 }
                 else if (transitionNumber == 2) //SECOND transition
                 {
+                    //set transition one to true
+                    transitionTwo.SetActive(true);
 
+                    //turn off round controller
+                    RoundControllerGameObject.SetActive(false);
                 }
-                break;
+                else if (transitionNumber == 3) //THIRD transition
+                {
+                    //set transition one to true
+                    transitionThree.SetActive(true);
+
+                    //turn off round controller
+                    RoundControllerGameObject.SetActive(false);
+                }
+
+                    break;
 
             case GameStates.failState:
                 //turn off the round controller
@@ -76,33 +89,40 @@ public class GameState : MonoBehaviour
 
                 break;
 
-            case GameStates.roundOne:
+            case GameStates.roundOne: //the games first round
                 //turn ON the round controller
                 RoundControllerGameObject.SetActive(true);
+
+                //turn OFF transition one
+                transitionOne.SetActive(false);
+
+                RoundControllerOnRoundStart(); //triggers Round controller to check GameStates enum
 
                 
 
-                RoundControllerOnRoundStart(); //triggers Round controller to check GameStates enum
-
-                //the games first round
-
                 break;
 
-            case GameStates.roundTwo:
+            case GameStates.roundTwo: //the games Second round
                 //turn ON the round controller
                 RoundControllerGameObject.SetActive(true);
+
+                //turn OFF transition two
+                transitionTwo.SetActive(false);
+
                 RoundControllerOnRoundStart(); //triggers Round controller to check GameStates enum
 
-                //the games Second round
-
+               
                 break;
 
-            case GameStates.roundThree:
+            case GameStates.roundThree: //the games Third round
                 //turn ON the round controller
                 RoundControllerGameObject.SetActive(true);
-                RoundControllerOnRoundStart(); //triggers Round controller to check GameStates enum
 
-                //the games Third round
+                //turn OFF transition Three
+                transitionThree.SetActive(false);
+
+                RoundControllerOnRoundStart(); //triggers Round controller to check GameStates enum
+     
 
                 break;
         }
@@ -124,6 +144,20 @@ public class GameState : MonoBehaviour
     public void StartRoundOne()
     {
         currentGameState = GameStates.roundOne;
+
+        OnGameStateSwitch();
+    }
+
+    public void StartRoundTwo()
+    {
+        currentGameState = GameStates.roundTwo;
+
+        OnGameStateSwitch();
+    }
+
+    public void StartRoundThree()
+    {
+        currentGameState = GameStates.roundThree;
 
         OnGameStateSwitch();
     }
