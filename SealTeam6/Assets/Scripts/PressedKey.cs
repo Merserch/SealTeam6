@@ -44,7 +44,7 @@ public class PressedKey : MonoBehaviour
     //Booleans
     private bool bugsChecked = false;
 
-    
+    public bool canBeDestroyed;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -72,6 +72,9 @@ public class PressedKey : MonoBehaviour
         transform.localScale = new Vector3(sizeCurrent, sizeCurrent, sizeCurrent);          //set starting size
         scalingDownTime = (unpressedSize - pressedSize)/ fallingTime;                       //multiplier for falling
         scalingUpTime = (unpressedSize = pressedSize) / retractTime;                        //multiplier for rising
+
+        //falling key cannot be destroyed yet
+        canBeDestroyed = false;
     }
 
     // Update is called once per frame
@@ -120,8 +123,9 @@ public class PressedKey : MonoBehaviour
         }
         else
         {
-                                                                        //TIMER IS LESS THAN 0, DESTROY
-
+            //TIMER IS LESS THAN 0, DESTROY
+            //will destroy in indKeyScript. this calls out when it is done
+            canBeDestroyed = true;
             Destroy(gameObject);
         }
 

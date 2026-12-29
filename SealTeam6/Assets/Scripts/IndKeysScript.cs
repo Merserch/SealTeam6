@@ -7,6 +7,9 @@ public class IndKeysScript : MonoBehaviour
 
     public GameObject crushPrefab;
 
+    private PressedKey fallingKeyScript;
+    private GameObject fallingKey;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -16,11 +19,29 @@ public class IndKeysScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (fallingKeyScript == null)
+        {
+            //do nothing
+            return;
+        }
+
+        if (fallingKeyScript.canBeDestroyed)
+        {
+            Destroy(fallingKey);
+        }
     }
 
     public void SpawnCrusher()
     {
-        Instantiate(crushPrefab, transform.position, Quaternion.identity);
+        if (fallingKey != null)
+        {
+            return;
+        }
+        else
+        {
+            fallingKeyScript = crushPrefab.GetComponent<PressedKey>();
+
+            fallingKey = Instantiate(crushPrefab, transform.position, Quaternion.identity);
+        }    
     }
 }
