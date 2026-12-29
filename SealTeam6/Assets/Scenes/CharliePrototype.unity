@@ -494,7 +494,8 @@ PrefabInstance:
       propertyPath: m_Color.a
       value: 0.9647059
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 5574917110104542587, guid: a0b520c8d1d69ba4ca60dc3ffb0696e2, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
@@ -519,6 +520,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93390eebefba9e8479cdaa39c356f08a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PressedKey
+  fallingTime: 1
+  pauseTime: 2
+  retractTime: 1
+  pressedSize: 1
+  unpressedSize: 2
+  startingTransparency: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
