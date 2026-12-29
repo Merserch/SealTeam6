@@ -62,9 +62,8 @@ public class AntAI : MonoBehaviour
 
     public void OnSquish()
     {
-        //don something
+        //do something
         Destroy(gameObject);
-        //remember to remove itself out of the roundContoller list too
     }
 
     Vector2 ChooseRandomPoint(Vector2 moveToPoint)
