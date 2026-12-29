@@ -6,6 +6,8 @@ using Unity.VisualScripting;
 
 public class RoundController : MonoBehaviour
 {
+    [Header("Scripts Needed")]
+    public AudioManager audioScript;
 
     //list and arraylist
     [Header("List of all bugs")]
@@ -178,6 +180,8 @@ public class RoundController : MonoBehaviour
         {
             int spawnPos = Random.Range(0, spawnLocations.Length);
             GameObject spawnedBug = Instantiate(defaultBug, spawnLocations[spawnPos].transform.position, Quaternion.identity);
+            AntAI spawnedBugScript = spawnedBug.GetComponent<AntAI>();
+            spawnedBugScript.audioScript = audioScript;
             bugs.Add(spawnedBug);
 
             // bugs spawned per wave / time to next wave (-0.5 to give a breather until the next wave) = the delay between bug spawns

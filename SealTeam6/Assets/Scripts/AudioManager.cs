@@ -36,7 +36,7 @@ public class AudioManager : MonoBehaviour
             Destroy(gameObject);
             return;
 
-            Instance = this;
+            //Instance = this;
         }
     }
 
@@ -44,6 +44,8 @@ public class AudioManager : MonoBehaviour
     {
         musicSource.clip = attackOfTheLittleGuys;
         musicSource.Play();
+        Debug.Log("Playing " + musicSource.clip.name);
+        Debug.Log("Volume is set to " + musicSource.volume);
     }
 
     private void OnDestroy()
@@ -80,7 +82,7 @@ public class AudioManager : MonoBehaviour
 
     //private void Update()
     //{
-    //    if(Keyboard.current.aKey.wasPressedThisFrame)
+    //    if (Keyboard.current.aKey.wasPressedThisFrame)
     //    {
     //        int check = Random.Range(0, 100);
     //        if (check <= screamChance)
@@ -88,12 +90,13 @@ public class AudioManager : MonoBehaviour
     //            Debug.Log("I rolled for a scream!");
     //            PlayScream();
 
-    //        } else
+    //        }
+    //        else
     //        {
     //            Debug.Log("I rolled for a crush!");
     //            PlayCrush();
     //        }
-            
+
     //    }
     //}
 

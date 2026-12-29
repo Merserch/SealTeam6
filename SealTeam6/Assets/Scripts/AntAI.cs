@@ -15,6 +15,8 @@ public class AntAI : MonoBehaviour
     public GameObject squishDefaultBugPrefab;
     public GameObject deadSprite;
 
+    public AudioManager audioScript;
+
     void Start()
     {
         currentBugState = bugState.walking;
@@ -86,6 +88,9 @@ public class AntAI : MonoBehaviour
         //do something
         Instantiate(deadSprite, transform.position, Quaternion.identity);
         Instantiate(squishDefaultBugPrefab, transform.position, Quaternion.identity);
+        
+        audioScript.SFXSquish();
+        
         Destroy(gameObject);
     }
 
