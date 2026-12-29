@@ -335,7 +335,7 @@ Transform:
   m_GameObject: {fileID: 104746295}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.83, y: -0.98, z: 0}
+  m_LocalPosition: {x: 0.87, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -412,8 +412,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 28
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -8217714832183615459, guid: fe9b5877ff0b320459163ce26c831561, type: 3}
 --- !u!1 &106591958
 GameObject:
   m_ObjectHideFlags: 0
@@ -441,7 +442,7 @@ Transform:
   m_GameObject: {fileID: 106591958}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.4, y: 0.39, z: 0}
+  m_LocalPosition: {x: 1.548, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -518,8 +519,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 24
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 1913865618546671544, guid: 0a0b426c9a4969d469cdb7dbe4df3c79, type: 3}
 --- !u!1 &124682937
 GameObject:
   m_ObjectHideFlags: 0
@@ -547,7 +549,7 @@ Transform:
   m_GameObject: {fileID: 124682937}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.9, y: 0.41, z: 0}
+  m_LocalPosition: {x: -2.772, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -624,8 +626,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 20
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 4051853549349518899, guid: 74c03c5ef7118c44cb77015ee73b966b, type: 3}
 --- !u!1 &176738374
 GameObject:
   m_ObjectHideFlags: 0
@@ -653,7 +656,7 @@ Transform:
   m_GameObject: {fileID: 176738374}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.15, y: -1, z: 0}
+  m_LocalPosition: {x: 5.18, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -730,8 +733,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 8
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 7635563162873571100, guid: 89054eaef5633384d8397c7b30f14225, type: 3}
 --- !u!1 &276241754
 GameObject:
   m_ObjectHideFlags: 0
@@ -862,7 +866,7 @@ Transform:
   m_GameObject: {fileID: 298129591}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.05, y: -0.98, z: 0}
+  m_LocalPosition: {x: -1.98, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -939,8 +943,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 36
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -4534634967793127557, guid: 9f2d8da44014a5b4f8e2c3410036a77a, type: 3}
 --- !u!1 &334018617
 GameObject:
   m_ObjectHideFlags: 0
@@ -999,7 +1004,7 @@ Transform:
   m_GameObject: {fileID: 338394886}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.39, y: 1.85, z: 0}
+  m_LocalPosition: {x: 6.55, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1076,8 +1081,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 11
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -4234336334418093689, guid: fefa3c3569b9b2a4499dc74906a4cdb7, type: 3}
 --- !u!1 &343763817
 GameObject:
   m_ObjectHideFlags: 0
@@ -1136,7 +1142,7 @@ Transform:
   m_GameObject: {fileID: 407521285}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.95, y: 1.85, z: 0}
+  m_LocalPosition: {x: 5.13, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1213,8 +1219,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 30
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -2799025756769327729, guid: 93e12e0579c0bbe4da0f5b87cf8ffc40, type: 3}
 --- !u!1 &409988370
 GameObject:
   m_ObjectHideFlags: 0
@@ -2054,8 +2061,8 @@ Transform:
   m_GameObject: {fileID: 743867496}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.11, y: -2.42, z: 0}
-  m_LocalScale: {x: 7.9821873, y: 1, z: 1}
+  m_LocalPosition: {x: 0.19, y: -2.42, z: 0}
+  m_LocalScale: {x: 5.213366, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1287492763}
@@ -2131,8 +2138,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 1
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -5858099061022299432, guid: 2e731da4ba2bf0c43b04c905af235d5e, type: 3}
 --- !u!1 &773483273
 GameObject:
   m_ObjectHideFlags: 0
@@ -2160,7 +2168,7 @@ Transform:
   m_GameObject: {fileID: 773483273}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.07, y: 0.44, z: 0}
+  m_LocalPosition: {x: 0.098, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2237,8 +2245,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 22
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 6916580865650861735, guid: bffa8cb002325e642a4828aeb3bcc390, type: 3}
 --- !u!1 &796193306
 GameObject:
   m_ObjectHideFlags: 0
@@ -2266,7 +2275,7 @@ Transform:
   m_GameObject: {fileID: 796193306}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.92, y: -0.93, z: 0}
+  m_LocalPosition: {x: -4.86, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2343,8 +2352,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 38
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 5251744956290624300, guid: a08d31c96878f864581d146371937d2a, type: 3}
 --- !u!1 &820912276
 GameObject:
   m_ObjectHideFlags: 0
@@ -2740,7 +2750,7 @@ Transform:
   m_GameObject: {fileID: 983514822}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.8, y: 1.85, z: 0}
+  m_LocalPosition: {x: 8.01, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2817,8 +2827,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 12
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 2802390101673249198, guid: 32590a20d72146e4c915e447792e1f8b, type: 3}
 --- !u!1 &1003059909
 GameObject:
   m_ObjectHideFlags: 0
@@ -2985,7 +2996,7 @@ Transform:
   m_GameObject: {fileID: 1010333230}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.86, y: 0.39, z: 0}
+  m_LocalPosition: {x: 2.989, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3062,8 +3073,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 25
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 2845491494293411322, guid: 665a883e5273b8a42b4882839ca3f999, type: 3}
 --- !u!1 &1012066545
 GameObject:
   m_ObjectHideFlags: 0
@@ -3166,7 +3178,7 @@ Transform:
   m_GameObject: {fileID: 1034813062}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.12, y: 1.85, z: 0}
+  m_LocalPosition: {x: -4.95, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3245,6 +3257,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
   keyTrigger: 19
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 6626051464634953487, guid: 41994102c5993104fbe4b7461b29782d, type: 3}
 --- !u!1 &1044509294
 GameObject:
   m_ObjectHideFlags: 0
@@ -3272,7 +3285,7 @@ Transform:
   m_GameObject: {fileID: 1044509294}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.26, y: 1.85, z: 0}
+  m_LocalPosition: {x: -2.1, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3349,8 +3362,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 34
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -1785357414251982577, guid: d9b48af3e8d3ad34ca722159471dfc68, type: 3}
 --- !u!1 &1058996734
 GameObject:
   m_ObjectHideFlags: 0
@@ -3378,7 +3392,7 @@ Transform:
   m_GameObject: {fileID: 1058996734}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.56, y: -0.98, z: 0}
+  m_LocalPosition: {x: -3.41, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3455,8 +3469,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 17
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 8579111415464493206, guid: 85d2257e3a914cb40bca0a1a1851dc1b, type: 3}
 --- !u!1 &1084562086
 GameObject:
   m_ObjectHideFlags: 0
@@ -3617,7 +3632,7 @@ Transform:
   m_GameObject: {fileID: 1086053057}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.73, y: 0.44, z: 0}
+  m_LocalPosition: {x: -5.64, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3694,8 +3709,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 33
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 1532440346177022758, guid: d4f2c8174fca4ea4c93532a3d78de5fd, type: 3}
 --- !u!1 &1127611901
 GameObject:
   m_ObjectHideFlags: 0
@@ -3723,7 +3739,7 @@ Transform:
   m_GameObject: {fileID: 1127611901}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.61, y: -1, z: 0}
+  m_LocalPosition: {x: 6.61, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3800,8 +3816,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 9
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 2840336364714655594, guid: 385df3ce79508c44da57805d2a93ac5f, type: 3}
 --- !u!1 &1128921854
 GameObject:
   m_ObjectHideFlags: 0
@@ -3997,7 +4014,7 @@ Transform:
   m_GameObject: {fileID: 1140439606}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.19, y: 0.44, z: 0}
+  m_LocalPosition: {x: -7.1, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4074,8 +4091,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 15
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -4910088520043721169, guid: 936f21f6e6a7df349a51c30cab5ce1cf, type: 3}
 --- !u!1 &1148283113
 GameObject:
   m_ObjectHideFlags: 0
@@ -4103,7 +4121,7 @@ Transform:
   m_GameObject: {fileID: 1148283113}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.76, y: 0.39, z: 0}
+  m_LocalPosition: {x: 5.85, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4180,8 +4198,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 6
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 8220889237160255426, guid: 01dfe5730f4caae409548bd95a71dc32, type: 3}
 --- !u!1 &1163952758
 GameObject:
   m_ObjectHideFlags: 0
@@ -4209,7 +4228,7 @@ Transform:
   m_GameObject: {fileID: 1163952758}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.52, y: 1.85, z: 0}
+  m_LocalPosition: {x: -6.42, y: 1.73, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4288,6 +4307,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
   keyTrigger: 37
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -7097860344766265739, guid: b89de64dad40b444cac910359a477b79, type: 3}
 --- !u!1 &1177739120
 GameObject:
   m_ObjectHideFlags: 0
@@ -4514,7 +4534,7 @@ Transform:
   m_GameObject: {fileID: 1257809750}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.63, y: -0.98, z: 0}
+  m_LocalPosition: {x: -0.55, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4591,8 +4611,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 16
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -4983721108374671077, guid: 7f28b7ee9bcdb0c41b0a0ace5960c2cf, type: 3}
 --- !u!1 &1270407474
 GameObject:
   m_ObjectHideFlags: 0
@@ -4695,7 +4716,7 @@ Transform:
   m_GameObject: {fileID: 1270658271}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.22, y: 0.39, z: 0}
+  m_LocalPosition: {x: 7.3, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4772,8 +4793,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 5
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -7850954222368666285, guid: 9d20d9435fe69ff4fbd88fe6220a7507, type: 3}
 --- !u!1 &1287492762
 GameObject:
   m_ObjectHideFlags: 0
@@ -5003,7 +5025,7 @@ Transform:
   m_GameObject: {fileID: 1389869124}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.31, y: 0.44, z: 0}
+  m_LocalPosition: {x: -4.22, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5080,8 +5102,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 18
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 2957404852419100943, guid: 80e3e2c290d869d499bb54d4e11090a5, type: 3}
 --- !u!1 &1497374488
 GameObject:
   m_ObjectHideFlags: 0
@@ -5140,7 +5163,7 @@ Transform:
   m_GameObject: {fileID: 1540516682}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.6, y: 1.85, z: 0}
+  m_LocalPosition: {x: 0.79, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5217,8 +5240,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 35
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 128889091407729587, guid: 04e23a90303d557448a2e11bdfe0313a, type: 3}
 --- !u!1 &1583959020
 GameObject:
   m_ObjectHideFlags: 0
@@ -5697,7 +5721,7 @@ Transform:
   m_GameObject: {fileID: 1691621498}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.55, y: 1.85, z: 0}
+  m_LocalPosition: {x: 3.67, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5774,8 +5798,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 29
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -5098722796299924958, guid: ebd57d15ed1214344b035827bd840b6e, type: 3}
 --- !u!1 &1738762690
 GameObject:
   m_ObjectHideFlags: 0
@@ -5971,7 +5996,7 @@ Transform:
   m_GameObject: {fileID: 1787334542}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.2, y: -1, z: 0}
+  m_LocalPosition: {x: 2.31, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6048,8 +6073,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 27
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -7590032424596528948, guid: d4950fd1f63f6a3428c27670796529d2, type: 3}
 --- !u!1 &1825135073
 GameObject:
   m_ObjectHideFlags: 0
@@ -6228,7 +6254,7 @@ Transform:
   m_GameObject: {fileID: 1863788640}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.39, y: -0.96, z: 0}
+  m_LocalPosition: {x: -6.29, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6305,8 +6331,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 40
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -2256291859449093197, guid: 222a510227535c645aa4aa24ef5933bd, type: 3}
 --- !u!1 &1877866910
 GameObject:
   m_ObjectHideFlags: 0
@@ -6498,7 +6525,7 @@ Transform:
   m_GameObject: {fileID: 1927622782}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.64, y: -1, z: 0}
+  m_LocalPosition: {x: 3.79, y: -1.05, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6575,8 +6602,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 7
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -5094934733069037180, guid: 5eabe8adeb53f3643aa21f8862acd12d, type: 3}
 --- !u!1 &1946261131
 GameObject:
   m_ObjectHideFlags: 0
@@ -6604,7 +6632,7 @@ Transform:
   m_GameObject: {fileID: 1946261131}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.86, y: 1.85, z: 0}
+  m_LocalPosition: {x: -0.66, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6681,8 +6709,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 39
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -8559468162881350516, guid: 96adde6b2bfc5ed4d8a0ff5f9daf614a, type: 3}
 --- !u!1 &1954798134
 GameObject:
   m_ObjectHideFlags: 0
@@ -6710,7 +6739,7 @@ Transform:
   m_GameObject: {fileID: 1954798134}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.99, y: 1.85, z: 0}
+  m_LocalPosition: {x: -7.85, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6789,6 +6818,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
   keyTrigger: 31
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 4359327472603921858, guid: 6ed8deca441aa3c4993132e9cae0dd31, type: 3}
 --- !u!1 &2018050901
 GameObject:
   m_ObjectHideFlags: 0
@@ -6906,7 +6936,7 @@ Transform:
   m_GameObject: {fileID: 2023232130}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.46, y: 0.44, z: 0}
+  m_LocalPosition: {x: -1.331, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6983,8 +7013,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 21
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: -2158441306721915952, guid: 88b24fbdf5bbd1f4a991121cafd461d8, type: 3}
 --- !u!1 &2048010772
 GameObject:
   m_ObjectHideFlags: 0
@@ -7012,7 +7043,7 @@ Transform:
   m_GameObject: {fileID: 2048010772}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.69, y: 1.85, z: 0}
+  m_LocalPosition: {x: -3.5, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7091,6 +7122,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
   keyTrigger: 32
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 7714416478726866884, guid: 40cd6bb835a76d841a9858f2b5cf3780, type: 3}
 --- !u!1 &2049424371
 GameObject:
   m_ObjectHideFlags: 0
@@ -7118,7 +7150,7 @@ Transform:
   m_GameObject: {fileID: 2049424371}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.11, y: 1.85, z: 0}
+  m_LocalPosition: {x: 2.25, y: 1.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7195,8 +7227,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 23
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 7809157847302988670, guid: bffd95521e923cc42893a930d71d83b1, type: 3}
 --- !u!1 &2110308464
 GameObject:
   m_ObjectHideFlags: 0
@@ -7224,7 +7257,7 @@ Transform:
   m_GameObject: {fileID: 2110308464}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.37, y: 0.39, z: 0}
+  m_LocalPosition: {x: 4.419, y: 0.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7301,8 +7334,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a7f1acb26958f14183da612c62ea54c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IndKeysScript
-  keyTrigger: 0
-  crushPrefab: {fileID: 0}
+  keyTrigger: 26
+  crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
+  keycap: {fileID: 3685002520340290964, guid: 99bc9a5f4ffe325438839b1c3611dc38, type: 3}
 --- !u!1 &2117778983
 GameObject:
   m_ObjectHideFlags: 0
@@ -7337,6 +7371,36 @@ MonoBehaviour:
   - {fileID: 1163952758}
   - {fileID: 1034813062}
   - {fileID: 2048010772}
+  - {fileID: 1044509294}
+  - {fileID: 1946261131}
+  - {fileID: 1540516682}
+  - {fileID: 2049424371}
+  - {fileID: 1691621498}
+  - {fileID: 407521285}
+  - {fileID: 338394886}
+  - {fileID: 983514822}
+  - {fileID: 1140439606}
+  - {fileID: 1086053057}
+  - {fileID: 1389869124}
+  - {fileID: 124682937}
+  - {fileID: 2023232130}
+  - {fileID: 773483273}
+  - {fileID: 106591958}
+  - {fileID: 1010333230}
+  - {fileID: 2110308464}
+  - {fileID: 1148283113}
+  - {fileID: 1270658271}
+  - {fileID: 1863788640}
+  - {fileID: 796193306}
+  - {fileID: 1058996734}
+  - {fileID: 298129591}
+  - {fileID: 1257809750}
+  - {fileID: 104746295}
+  - {fileID: 1787334542}
+  - {fileID: 1927622782}
+  - {fileID: 176738374}
+  - {fileID: 1127611901}
+  - {fileID: 743867496}
 --- !u!4 &2117778985
 Transform:
   m_ObjectHideFlags: 0

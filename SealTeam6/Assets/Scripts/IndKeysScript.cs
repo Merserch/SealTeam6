@@ -7,6 +7,9 @@ public class IndKeysScript : MonoBehaviour
 
     public GameObject crushPrefab;
 
+    [Header("The Sprite of tha falling Key")]
+    public Sprite keycap;
+
     private PressedKey fallingKeyScript;
     private GameObject fallingKey;
 
@@ -40,8 +43,12 @@ public class IndKeysScript : MonoBehaviour
         else
         {
             fallingKeyScript = crushPrefab.GetComponent<PressedKey>();
+            
 
             fallingKey = Instantiate(crushPrefab, transform.position, Quaternion.identity);
+
+            SpriteRenderer keySR = fallingKey.GetComponent<SpriteRenderer>();
+            keySR.sprite = keycap;
         }    
     }
 }

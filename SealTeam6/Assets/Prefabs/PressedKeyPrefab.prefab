@@ -108,12 +108,13 @@ MonoBehaviour:
   fallingTime: 0.2
   pauseTime: 0.8
   retractTime: 0.3
-  pressedSize: 0.27
-  unpressedSize: 0.75
+  pressedSize: 0.07
+  unpressedSize: 0.1
   startingTransparency: 0
   enemyLayer:
     serializedVersion: 2
     m_Bits: 64
+  canBeDestroyed: 0
 --- !u!61 &1766672331436137025
 BoxCollider2D:
   m_ObjectHideFlags: 0
