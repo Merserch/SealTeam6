@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using UnityEngine;
 
 
@@ -34,17 +35,29 @@ public class PressedKey : MonoBehaviour
 
     //GET THIS STUFF
     SpriteRenderer sprite;
+    BoxCollider2D colider;  //BUG CHECKER
+
+    [Header("Transparency Variable")]
+    [SerializeField] private string targetTag = "Enemy";
+
 
     //Booleans
     private bool bugsChecked = false;
 
+    
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        timer = fallingTime + pauseTime + retractTime;  //Timer set to total of times
+        //GET THAT STUFF
         sprite = GetComponent<SpriteRenderer>();        //Got dat shit
+        colider = GetComponent<BoxCollider2D>();        //Got dat shit
+        colider.isTrigger = true;                       //Make sure it can trigger
+        colider.enabled = false;                        //disabled until fully down
+
+        timer = fallingTime + pauseTime + retractTime;  //Timer set to total of times
+        
         color = sprite.color;                           //set base colours 
         color.a = startingTransparency;                 //set the alpha to starting value
         sprite.color = color;                           //assign the colour to the sprite
@@ -89,7 +102,7 @@ public class PressedKey : MonoBehaviour
                     {color.a = 1f;}
                                                                         //after suring those up, check for bugs
                     if (!bugsChecked)
-                                                                                { BugCheck(); bugsChecked = true; }
+                                                                                { colider.enabled = true; bugsChecked = true; }
 
                     //then nothing will happen
                         
@@ -97,6 +110,8 @@ public class PressedKey : MonoBehaviour
             }
             else
             {
+                if(bugsChecked)
+                                                                               { colider.enabled = false; bugsChecked = false; }
                                                                         //retract "animation"
                 sizeCurrent += scalingUpTime * Time.deltaTime;
                 color.a -= transparencyOut * Time.deltaTime;
@@ -113,8 +128,16 @@ public class PressedKey : MonoBehaviour
         transform.localScale = new Vector3(sizeCurrent, sizeCurrent, sizeCurrent);
     }
 
-    void BugCheck()
+    private void OnCollisionEnter(Collision collision)
     {
+        if (!collision.gameObject.CompareTag(targetTag)) return;         //colliding with anything beside an enemy returns nothing
+        UnityEngine.Debug.Log("I couldn't destroy you...");
+
+        if (!collision.gameObject.CompareTag(null)) return;         //colliding with anything beside an enemy returns nothing
+        UnityEngine.Debug.Log("Nothing there.");
+
+        Destroy(collision.gameObject);                        //colliding destroys the enemy
+        UnityEngine.Debug.Log("I want to destroy you!");
 
     }
 }
