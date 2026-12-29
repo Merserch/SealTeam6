@@ -38,7 +38,7 @@ public class PressedKey : MonoBehaviour
     BoxCollider2D colider;  //BUG CHECKER
 
     [Header("Transparency Variable")]
-    [SerializeField] private string targetTag = "Enemy";
+    [SerializeField] private LayerMask enemyLayer;
 
 
     //Booleans
@@ -102,7 +102,8 @@ public class PressedKey : MonoBehaviour
                     {color.a = 1f;}
                                                                         //after suring those up, check for bugs
                     if (!bugsChecked)
-                                                                                { colider.enabled = true; bugsChecked = true; }
+                                                                        { colider.enabled = true; BugCheck(); bugsChecked = true; }
+                    
 
                     //then nothing will happen
                         
@@ -128,16 +129,26 @@ public class PressedKey : MonoBehaviour
         transform.localScale = new Vector3(sizeCurrent, sizeCurrent, sizeCurrent);
     }
 
-    private void OnCollisionEnter(Collision collision)
+    //private void OnCollisionStay2D(Collision2D collision)
+    //{
+    //    if (!collision.gameObject.CompareTag(targetTag)) return;         //colliding with anything beside an enemy returns nothing
+    //    UnityEngine.Debug.Log("I couldn't destroy you...");
+
+    //    if (!collision.gameObject.CompareTag(null)) return;         //colliding with anything beside an enemy returns nothing
+    //    UnityEngine.Debug.Log("Nothing there.");
+
+    //    Destroy(collision.gameObject);                        //colliding destroys the enemy
+    //    UnityEngine.Debug.Log("I want to destroy you!");
+
+    //}
+
+    void BugCheck()
     {
-        if (!collision.gameObject.CompareTag(targetTag)) return;         //colliding with anything beside an enemy returns nothing
-        UnityEngine.Debug.Log("I couldn't destroy you...");
-
-        if (!collision.gameObject.CompareTag(null)) return;         //colliding with anything beside an enemy returns nothing
-        UnityEngine.Debug.Log("Nothing there.");
-
-        Destroy(collision.gameObject);                        //colliding destroys the enemy
-        UnityEngine.Debug.Log("I want to destroy you!");
-
+        Collider2D[] hits = Physics2D.OverlapBoxAll(colider.transform.position, colider.size, 0f, enemyLayer);
+        UnityEngine.Debug.Log("Found " + hits.Length + " bug(s)!");
+        foreach (Collider2D hit in hits)
+        {
+            Destroy(hit.gameObject);
+        }
     }
 }
