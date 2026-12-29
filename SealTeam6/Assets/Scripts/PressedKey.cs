@@ -152,7 +152,9 @@ public class PressedKey : MonoBehaviour
         UnityEngine.Debug.Log("Found " + hits.Length + " bug(s)!");
         foreach (Collider2D hit in hits)
         {
-            Destroy(hit.gameObject);
+            AntAI defaultAntAiScript = hit.GetComponent<AntAI>();
+            defaultAntAiScript.OnSquish();
+
         }
     }
 }

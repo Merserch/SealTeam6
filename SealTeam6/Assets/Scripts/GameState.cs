@@ -13,6 +13,8 @@ public class GameState : MonoBehaviour
 
     int transitionNumber;
 
+    int introductionNumber;
+
     [HideInInspector] public enum GameStates
     {
         intro, transition, failState, roundOne, roundTwo, roundThree
@@ -25,6 +27,9 @@ public class GameState : MonoBehaviour
         currentGameState = GameStates.intro;
 
         OnGameStateSwitch();
+
+        introductionNumber = 0;
+        transitionNumber = 0;
     }
 
     // Update is called once per frame
@@ -40,10 +45,19 @@ public class GameState : MonoBehaviour
             case GameStates.intro:
                 //turn off the round controller
                 RoundControllerGameObject.SetActive(false);
+                introductionNumber++;
 
-                //The games Intro
-                introduction.SetActive(true);
+                if (introductionNumber == 1)
+                {
+                    //The games StartScreen
+                    introduction.SetActive(true);
+                }
+                else if (introductionNumber == 2)
+                {
+                    //this will be a tutorial how to play
 
+                    
+                }
                 break;
 
             case GameStates.transition:

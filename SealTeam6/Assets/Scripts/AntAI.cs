@@ -12,6 +12,9 @@ public class AntAI : MonoBehaviour
 
     public float idleTime;
 
+    public GameObject squishDefaultBugPrefab;
+    public GameObject deadSprite;
+
     void Start()
     {
         currentBugState = bugState.walking;
@@ -81,6 +84,8 @@ public class AntAI : MonoBehaviour
     public void OnSquish()
     {
         //do something
+        Instantiate(deadSprite, transform.position, Quaternion.identity);
+        Instantiate(squishDefaultBugPrefab, transform.position, Quaternion.identity);
         Destroy(gameObject);
     }
 
