@@ -32,9 +32,27 @@ public class AntAI : MonoBehaviour
         }
         else
         {
+            //sending out a raycast from the bugs position to the move to point
+            Vector2 RayDirection = moveToPoint - (Vector2)transform.position;
+            float dist = Vector2.Distance(transform.position, moveToPoint);
+            RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position, RayDirection, dist);
+
+            Debug.DrawRay(transform.position, RayDirection);
+
+            foreach (RaycastHit2D hit in hits)
+            {
+                if (hit.collider.CompareTag("HurtsBugs"))
+                {
+                    moveToPoint = transform.position;
+                    return;
+                }
+            }
+           
             Vector2 direction = (Vector3)moveToPoint - transform.position;
             direction.Normalize();
             transform.position += (Vector3)direction * baseSpeed * Time.deltaTime;
+            
+                
         }
 
         

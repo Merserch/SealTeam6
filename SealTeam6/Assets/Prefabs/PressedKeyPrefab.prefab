@@ -13,8 +13,8 @@ GameObject:
   - component: {fileID: 2771528613555812526}
   - component: {fileID: 1766672331436137025}
   m_Layer: 0
-  m_Name: PressedKey
-  m_TagString: Untagged
+  m_Name: PressedKeyPrefab
+  m_TagString: HurtsBugs
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 15
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7994904882178888886, guid: df9fb7cfd6abc3845846b5086e15d48f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -108,7 +108,7 @@ MonoBehaviour:
   fallingTime: 0.28
   pauseTime: 1.53
   retractTime: 1
-  pressedSize: 0.33
+  pressedSize: 0.27
   unpressedSize: 1
   startingTransparency: 0
   enemyLayer:
@@ -158,5 +158,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2.1488204, y: 1.9191455}
   m_EdgeRadius: 0
