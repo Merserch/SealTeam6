@@ -12,13 +12,7 @@ public class TutorialTwo : MonoBehaviour
     public UnityEvent StartRoundTwo;
     public GameObject repairAnim;
 
-    
-
-    void Start()
-    {
-        
-    }
-
+   
     // Update is called once per frame
     void Update()
     {

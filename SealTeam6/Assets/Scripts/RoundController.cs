@@ -23,6 +23,7 @@ public class RoundController : MonoBehaviour
     [Header("Bug Prefabs")]
     public GameObject defaultBug;
     public GameObject armourBug;
+    public GameObject paperTransitionPrefab;
 
 
     //this will change based on the values set in gamestate
@@ -137,6 +138,9 @@ public class RoundController : MonoBehaviour
             gameStateScript.currentGameState = GameState.GameStates.failState;
             gameStateScript.OnGameStateSwitch();
 
+            //play failure music
+            audioScript.PlayMusic(audioScript.theFateOfTheBoard);
+
             //DESTROY ALL BUGS
             for (int i = bugs.Count - 1; i >= 0; --i)
             {
@@ -155,6 +159,8 @@ public class RoundController : MonoBehaviour
 
             timeSinceLastWave = 0;
             destroyedKeys = 0;
+
+            gameStateScript.currentScoreCounterNumber = 0;
 
             //DO NOT CONTINUE DOWN THE SCRIPT
             return;
@@ -190,8 +196,9 @@ public class RoundController : MonoBehaviour
 
                 //add a few second gap here with coroutine  (maybe particle effects too?)
 
-                gameStateScript.currentGameState = GameState.GameStates.transition;
-                gameStateScript.OnGameStateSwitch();
+                //coroutine to start transition anim
+                StartCoroutine(paperAnim());
+                
             }
         }
 
@@ -351,6 +358,15 @@ public class RoundController : MonoBehaviour
         }
         yield return null;
 
+    }
+
+    public IEnumerator paperAnim()
+    {
+        yield return new WaitForSeconds(1f);
+        Instantiate(paperTransitionPrefab, transform.position, Quaternion.identity);
+        yield return new WaitForSeconds(1f);
+        gameStateScript.currentGameState = GameState.GameStates.transition;
+        gameStateScript.OnGameStateSwitch();
     }
 
 }

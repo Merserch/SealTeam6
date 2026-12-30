@@ -118,12 +118,14 @@ public class ArmourAntAI : MonoBehaviour
             //instantiate injured bug
             GameObject spawningInjuredBug = Instantiate(injuredArmourBugPrefab, transform.position, Quaternion.identity);
             ArmourAntAI injuredBugAiScript = spawningInjuredBug.GetComponent<ArmourAntAI>();
+            roundControllerScript.bugs.Add(spawningInjuredBug);
             injuredBugAiScript.baseSpeed = baseSpeed + 2;
             injuredBugAiScript.armourBugLife = 1;
             injuredBugAiScript.audioScript = audioScript;
             injuredBugAiScript.inputScript = inputScript;
             injuredBugAiScript.timeUntilAttack = timeUntilAttack;
             injuredBugAiScript.timeSinceSpawnIn = timeSinceSpawnIn;
+            injuredBugAiScript.roundControllerScript = roundControllerScript;
 
             //make them invinsible for a second or two
             injuredBugAiScript.StartCoroutine(injuredBugAiScript.invinsibleTimer());
