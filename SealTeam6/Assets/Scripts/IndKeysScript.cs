@@ -86,6 +86,7 @@ public class IndKeysScript : MonoBehaviour
                 keyIsInjured = true;
                 reparingSlider.value = 0;
                 injuredKey.SetActive(true);
+                reparingAnimation.SetActive(false);
 
                 //injured keys will be added in antAi scripts attack
                 break;

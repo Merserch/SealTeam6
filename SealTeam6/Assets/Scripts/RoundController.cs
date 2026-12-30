@@ -145,6 +145,7 @@ public class RoundController : MonoBehaviour
 
         if (slider.value == 0)
         {
+            StopCoroutine(SpawningBugs());
             //fail state
             gameStateScript.currentGameState = GameState.GameStates.failState;
             gameStateScript.OnGameStateSwitch();
@@ -164,8 +165,11 @@ public class RoundController : MonoBehaviour
             {
                 IndKeysScript indKeyScript = inputScript.keys[i].GetComponent<IndKeysScript>();
                 indKeyScript.keyState = indKeyState.healthy;
-                indKeyScript.injuredKey.SetActive(false);
                 indKeyScript.reparingAnimation.SetActive(false);
+                indKeyScript.injuredKey.SetActive(false);
+                indKeyScript.SpawnCrusher();
+
+
             }
 
             timeSinceLastWave = 0;
