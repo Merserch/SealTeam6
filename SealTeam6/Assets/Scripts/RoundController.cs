@@ -1,7 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using static GameState;
 using static IndKeysScript;
 
 public class RoundController : MonoBehaviour
@@ -24,6 +26,14 @@ public class RoundController : MonoBehaviour
     public GameObject defaultBug;
     public GameObject armourBug;
     public GameObject paperTransitionPrefab;
+
+    //Scoreboard
+    [Header("Scoreboard")]
+    public GameObject highScoreCounter;
+    public GameObject currentScoreCounter;
+
+    [HideInInspector] public float highscoreCounterNumber;
+    [HideInInspector] public float currentScoreCounterNumber;
 
 
     //this will change based on the values set in gamestate
@@ -114,6 +124,7 @@ public class RoundController : MonoBehaviour
     private int numberOfDefaultBugsSpawned;
     private int numberOfArmourBugsSpawned;
 
+
     [Header("Controller for the slider")]
     public Slider slider;
     [HideInInspector] public int destroyedKeys;
@@ -160,7 +171,7 @@ public class RoundController : MonoBehaviour
             timeSinceLastWave = 0;
             destroyedKeys = 0;
 
-            gameStateScript.currentScoreCounterNumber = 0;
+            currentScoreCounterNumber = 0;
 
             //DO NOT CONTINUE DOWN THE SCRIPT
             return;
@@ -209,6 +220,22 @@ public class RoundController : MonoBehaviour
             if (bugs[i] == null)
             {
                 bugs.Remove(bugs[i]);
+                currentScoreCounterNumber++;
+                if (gameStateScript.currentGameState == GameStates.roundFour)
+                {
+                    currentScoreCounterNumber += 1 * Time.deltaTime;
+                    TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
+                    currentScoreText.text = "" + Mathf.Round(currentScoreCounterNumber);
+
+                    if (currentScoreCounterNumber > highscoreCounterNumber)
+                    {
+                        highscoreCounterNumber = currentScoreCounterNumber;
+
+                        TextMeshProUGUI highscoreText = highScoreCounter.GetComponent<TextMeshProUGUI>();
+                        highscoreText.text = "" + Mathf.Round(highscoreCounterNumber);
+                    }
+
+                }
             }
         }  
     }
@@ -300,6 +327,7 @@ public class RoundController : MonoBehaviour
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
                 currentWave = 0; //reset wave counter
+                currentScoreCounterNumber = 0; //start score at 0
 
                 break;
         }

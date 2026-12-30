@@ -27,8 +27,6 @@ public class GameState : MonoBehaviour
     public AudioManager audioScript;
 
     int transitionNumber;
-    [HideInInspector] public float highscoreCounterNumber;
-    [HideInInspector] public float currentScoreCounterNumber;
 
     [HideInInspector] public enum GameStates
     {
@@ -48,21 +46,21 @@ public class GameState : MonoBehaviour
 
     void Update()
     {
-        if (currentGameState == GameStates.roundFour)
-        {
-            currentScoreCounterNumber += 1 * Time.deltaTime;
-            TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
-            currentScoreText.text = "currentScore: " + Mathf.Round(currentScoreCounterNumber);
+        //if (currentGameState == GameStates.roundFour)
+        //{
+        //    currentScoreCounterNumber += 1 * Time.deltaTime;
+        //    TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
+        //    currentScoreText.text = "currentScore: " + Mathf.Round(currentScoreCounterNumber);
 
-            if (currentScoreCounterNumber > highscoreCounterNumber)
-            {
-                highscoreCounterNumber = currentScoreCounterNumber;
+        //    if (currentScoreCounterNumber > highscoreCounterNumber)
+        //    {
+        //        highscoreCounterNumber = currentScoreCounterNumber;
 
-                TextMeshProUGUI highscoreText = highScoreCounter.GetComponent<TextMeshProUGUI>();
-                highscoreText.text = "High Score: " + Mathf.Round(highscoreCounterNumber);
-            }
+        //        TextMeshProUGUI highscoreText = highScoreCounter.GetComponent<TextMeshProUGUI>();
+        //        highscoreText.text = "High Score: " + Mathf.Round(highscoreCounterNumber);
+        //    }
             
-        }
+        //}
     }
 
     public void OnGameStateSwitch()
