@@ -115,41 +115,41 @@ public class AudioManager : MonoBehaviour
     }
 
 
-    private void Update()                                       //EVERYTHING IN UPDATE IS JUST FOR TESTING
-    {
-        if (Keyboard.current.aKey.wasPressedThisFrame)
-        {
-            int check = Random.Range(0, 100);
-            if (check <= screamChance)
-            {
-                Debug.Log("I rolled for a scream!");
-                PlayScream();
+    //private void Update()                                       //EVERYTHING IN UPDATE IS JUST FOR TESTING
+    //{
+    //    if (Keyboard.current.aKey.wasPressedThisFrame)
+    //    {
+    //        int check = Random.Range(0, 100);
+    //        if (check <= screamChance)
+    //        {
+    //            Debug.Log("I rolled for a scream!");
+    //            PlayScream();
 
-            }
-            else
-            {
-                Debug.Log("I rolled for a crush!");
-                PlayCrush();
-            }
+    //        }
+    //        else
+    //        {
+    //            Debug.Log("I rolled for a crush!");
+    //            PlayCrush();
+    //        }
 
-        }
+    //    }
 
-        if (Keyboard.current.sKey.wasPressedThisFrame)
-        {
-            if (musicSource.clip == attackOfTheLittleGuys)
-            {
-                PlayMusic(theFateOfTheBoard);
-            }
-            else
-            {
-                PlayMusic(attackOfTheLittleGuys);
-            }
-        }
-        if (Keyboard.current.dKey.wasPressedThisFrame)
-        {
-            PlayFailure();
-        }
-    }
+    //    if (Keyboard.current.sKey.wasPressedThisFrame)
+    //    {
+    //        if (musicSource.clip == attackOfTheLittleGuys)
+    //        {
+    //            PlayMusic(theFateOfTheBoard);
+    //        }
+    //        else
+    //        {
+    //            PlayMusic(attackOfTheLittleGuys);
+    //        }
+    //    }
+    //    if (Keyboard.current.dKey.wasPressedThisFrame)
+    //    {
+    //        PlayFailure();
+    //    }
+    //}
 
     //=======SFX LIBRARY=========
     public void SFXSquish()
