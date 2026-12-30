@@ -22,7 +22,7 @@ public class AudioManager : MonoBehaviour
     public int screamChance;
     public List<AudioClip> screams;
     public List<AudioClip> crushes;
-    
+    public List<AudioClip> eatings;
 
 
 
@@ -36,7 +36,7 @@ public class AudioManager : MonoBehaviour
             Destroy(gameObject);
             return;
 
-            Instance = this;
+            //Instance = this;
         }
     }
 
@@ -44,6 +44,9 @@ public class AudioManager : MonoBehaviour
     {
         musicSource.clip = attackOfTheLittleGuys;
         musicSource.Play();
+
+        Debug.Log("Playing " + musicSource.clip.name);
+        Debug.Log("Volume is set to " + musicSource.volume);
     }
 
     private void OnDestroy()
@@ -78,24 +81,31 @@ public class AudioManager : MonoBehaviour
     }
 
 
-    //private void Update()
-    //{
-    //    if(Keyboard.current.aKey.wasPressedThisFrame)
-    //    {
-    //        int check = Random.Range(0, 100);
-    //        if (check <= screamChance)
-    //        {
-    //            Debug.Log("I rolled for a scream!");
-    //            PlayScream();
+    private void Update()
+    {
+        if (Keyboard.current.aKey.wasPressedThisFrame)
+        {
+            int check = Random.Range(0, 100);
+            if (check <= screamChance)
+            {
+                Debug.Log("I rolled for a scream!");
+                PlayScream();
 
-    //        } else
-    //        {
-    //            Debug.Log("I rolled for a crush!");
-    //            PlayCrush();
-    //        }
-            
-    //    }
-    //}
+            }
+            else
+            {
+                Debug.Log("I rolled for a crush!");
+                PlayCrush();
+            }
+
+        }
+
+        if (Keyboard.current.sKey.wasPressedThisFrame)
+        {
+            Debug.Log("I'm biting the board!");
+            PlayEating();
+        }
+    }
 
     public void SFXSquish()
     {
@@ -122,5 +132,11 @@ public class AudioManager : MonoBehaviour
     {
         Debug.Log("Play a scream!");
         SFXSource.PlayOneShot(screams[Random.Range(0, screams.Count)]);
+    }
+
+    public void PlayEating()
+    {
+        int index = Random.Range(0, eatings.Count);
+        SFXSource.PlayOneShot(eatings[index]);
     }
 }

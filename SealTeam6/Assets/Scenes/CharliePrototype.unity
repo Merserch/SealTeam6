@@ -510,48 +510,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2134406940 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2867178974206813775, guid: 4f9c9fefe587a8f4ab5279a710254242, type: 3}
-  m_PrefabInstance: {fileID: 1366364427}
-  m_PrefabAsset: {fileID: 0}
---- !u!58 &2134406941
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2134406940}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 13.21
---- !u!1001 &1780113371207857757
+--- !u!1001 &1976816158
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -608,6 +567,47 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4b633d10284e2d147ac91cc97c918152, type: 3}
+--- !u!1 &2134406940 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2867178974206813775, guid: 4f9c9fefe587a8f4ab5279a710254242, type: 3}
+  m_PrefabInstance: {fileID: 1366364427}
+  m_PrefabAsset: {fileID: 0}
+--- !u!58 &2134406941
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2134406940}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 13.21
 --- !u!1001 &9135374817699775424
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -674,4 +674,4 @@ SceneRoots:
   - {fileID: 1767848427}
   - {fileID: 9135374817699775424}
   - {fileID: 1366364427}
-  - {fileID: 1780113371207857757}
+  - {fileID: 1976816158}

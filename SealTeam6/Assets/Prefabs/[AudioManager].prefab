@@ -45,7 +45,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.67
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -178,7 +178,7 @@ MonoBehaviour:
   musicSource: {fileID: 6409986179300874978}
   SFXSource: {fileID: 8174178763052577762}
   attackOfTheLittleGuys: {fileID: 8300000, guid: d318d440d072c994eae5d8dc2ac7a190, type: 3}
-  screamChance: 14
+  screamChance: 22
   screams:
   - {fileID: 8300000, guid: eaf0c1defb7bc69499450fac834a335c, type: 3}
   - {fileID: 8300000, guid: 3cd25d28e78a5ef40b044befdf7caaea, type: 3}
@@ -197,6 +197,13 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 00294f816a759e04f9717f38c5416b0b, type: 3}
   - {fileID: 8300000, guid: 473c8a353ea9268498b39fc92fafc204, type: 3}
   - {fileID: 8300000, guid: 7d28540146fece3468c06bef8fa38689, type: 3}
+  eatings:
+  - {fileID: 8300000, guid: 2292db24df13b624284f0df1064660af, type: 3}
+  - {fileID: 8300000, guid: 8cc2cf9ba3b88eb438a7cb97897f6a21, type: 3}
+  - {fileID: 8300000, guid: 59bbd6dd12ec7a44bb7eea35383ad3f6, type: 3}
+  - {fileID: 8300000, guid: 7ce49c1e5f16a274d82aa207dc4d9ec0, type: 3}
+  - {fileID: 8300000, guid: ebc364b20d62ac04ca7fe667c3189804, type: 3}
+  - {fileID: 8300000, guid: 0c6de93cd690f2a4291a3d94cc325dbd, type: 3}
 --- !u!1 &6609559130027159978
 GameObject:
   m_ObjectHideFlags: 0
