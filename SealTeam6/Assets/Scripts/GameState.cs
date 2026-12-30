@@ -6,6 +6,7 @@ public class GameState : MonoBehaviour
     public GameObject RoundControllerGameObject;
 
     [Header("GameObjects that will become visible at the designated time")]
+    public GameObject playerUI;
     public GameObject introduction;
     public GameObject transitionOne;
     public GameObject transitionTwo;
@@ -45,6 +46,7 @@ public class GameState : MonoBehaviour
             case GameStates.intro:
                 //turn off the round controller
                 RoundControllerGameObject.SetActive(false);
+                playerUI.SetActive(false);
                 introductionNumber++;
 
                 if (introductionNumber == 1)
@@ -63,6 +65,7 @@ public class GameState : MonoBehaviour
             case GameStates.transition:
                 //turn off the round controller
                 RoundControllerGameObject.SetActive(false);
+                playerUI.SetActive(false);
 
                 //Transitional phases
                 transitionNumber++;
@@ -97,7 +100,7 @@ public class GameState : MonoBehaviour
             case GameStates.failState:
                 //turn off the round controller
                 RoundControllerGameObject.SetActive(false);
-                
+                playerUI.SetActive(false ); 
 
                 //What happends when you fail
 
@@ -106,6 +109,7 @@ public class GameState : MonoBehaviour
             case GameStates.roundOne: //the games first round
                 //turn ON the round controller
                 RoundControllerGameObject.SetActive(true);
+                playerUI.SetActive(true);
 
                 //turn OFF transition one
                 transitionOne.SetActive(false);
@@ -119,6 +123,7 @@ public class GameState : MonoBehaviour
             case GameStates.roundTwo: //the games Second round
                 //turn ON the round controller
                 RoundControllerGameObject.SetActive(true);
+                playerUI.SetActive(true);
 
                 //turn OFF transition two
                 transitionTwo.SetActive(false);
@@ -131,6 +136,7 @@ public class GameState : MonoBehaviour
             case GameStates.roundThree: //the games Third round
                 //turn ON the round controller
                 RoundControllerGameObject.SetActive(true);
+                playerUI.SetActive(true);
 
                 //turn OFF transition Three
                 transitionThree.SetActive(false);

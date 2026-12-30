@@ -74,7 +74,7 @@ public class ArmourAntAI : MonoBehaviour
         }
 
         //ATTACKING
-        timeSinceSpawnIn += Time.deltaTime;
+        timeSinceSpawnIn += 1 * Time.deltaTime;
         if (timeSinceSpawnIn > timeUntilAttack)
         {
             //do attack
@@ -202,6 +202,8 @@ public class ArmourAntAI : MonoBehaviour
                 closestKeyIndex = i;
             }
         }
+
+        audioScript.PlayEating();
 
         IndKeysScript keyToDestroyScript = inputScript.keys[closestKeyIndex].GetComponent<IndKeysScript>();
         keyToDestroyScript.keyState = IndKeysScript.indKeyState.injured;
