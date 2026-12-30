@@ -193,11 +193,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -22.517397
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -221,6 +221,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 6340129}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6340131 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 6340129}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &9764001
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -637,7 +648,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -7850954222368666285, guid: 9d20d9435fe69ff4fbd88fe6220a7507, type: 3}
   injuredKey: {fileID: 536996561}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 116437295}
   keyState: 0
 --- !u!212 &27133644
 SpriteRenderer:
@@ -960,7 +971,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -1785357414251982577, guid: d9b48af3e8d3ad34ca722159471dfc68, type: 3}
   injuredKey: {fileID: 2072911238}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 862867292}
   keyState: 0
 --- !u!212 &52840658
 SpriteRenderer:
@@ -1071,7 +1082,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 7635563162873571100, guid: 89054eaef5633384d8397c7b30f14225, type: 3}
   injuredKey: {fileID: 1529045863}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 744674264}
   keyState: 0
 --- !u!212 &71658365
 SpriteRenderer:
@@ -1346,11 +1357,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -33.67391
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1374,6 +1385,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 74502540}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &74502542 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 74502540}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &76562130
 GameObject:
   m_ObjectHideFlags: 0
@@ -1630,11 +1652,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 50.178474
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -20.962988
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1648,6 +1670,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5029224379966135881, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 876062382}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1930,11 +1956,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -145.8104
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1958,6 +1984,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 116437293}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &116437295 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 116437293}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &129416033
 GameObject:
   m_ObjectHideFlags: 0
@@ -2366,7 +2403,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 7809157847302988670, guid: bffd95521e923cc42893a930d71d83b1, type: 3}
   injuredKey: {fileID: 1821035465}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1432644208}
   keyState: 0
 --- !u!212 &154345414
 SpriteRenderer:
@@ -3220,7 +3257,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -8217714832183615459, guid: fe9b5877ff0b320459163ce26c831561, type: 3}
   injuredKey: {fileID: 1384600728}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1052133873}
   keyState: 0
 --- !u!212 &271289741
 SpriteRenderer:
@@ -3331,7 +3368,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 3685002520340290964, guid: 99bc9a5f4ffe325438839b1c3611dc38, type: 3}
   injuredKey: {fileID: 1157885697}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 618406862}
   keyState: 0
 --- !u!212 &285763238
 SpriteRenderer:
@@ -3826,7 +3863,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 5251744956290624300, guid: a08d31c96878f864581d146371937d2a, type: 3}
   injuredKey: {fileID: 1949053604}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 835808294}
   keyState: 0
 --- !u!212 &332876346
 SpriteRenderer:
@@ -4342,7 +4379,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 1913865618546671544, guid: 0a0b426c9a4969d469cdb7dbe4df3c79, type: 3}
   injuredKey: {fileID: 1195687169}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1845146497}
   keyState: 0
 --- !u!212 &386252568
 SpriteRenderer:
@@ -4453,7 +4490,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 6916580865650861735, guid: bffa8cb002325e642a4828aeb3bcc390, type: 3}
   injuredKey: {fileID: 1765493179}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1172776724}
   keyState: 0
 --- !u!212 &394863765
 SpriteRenderer:
@@ -4564,7 +4601,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -8559468162881350516, guid: 96adde6b2bfc5ed4d8a0ff5f9daf614a, type: 3}
   injuredKey: {fileID: 1448860609}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1390386165}
   keyState: 0
 --- !u!212 &401655761
 SpriteRenderer:
@@ -5037,11 +5074,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -125.097275
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5065,6 +5102,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 509004910}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &509004912 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 509004910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &536996561
 GameObject:
   m_ObjectHideFlags: 0
@@ -5279,11 +5327,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -52.815674
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5307,6 +5355,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 549045730}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &549045732 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 549045730}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &562451232
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5612,11 +5671,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -104.65559
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5640,6 +5699,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 618406860}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &618406862 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 618406860}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &619866748
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5768,7 +5838,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 1532440346177022758, guid: d4f2c8174fca4ea4c93532a3d78de5fd, type: 3}
   injuredKey: {fileID: 154050673}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 705089340}
   keyState: 0
 --- !u!212 &631267901
 SpriteRenderer:
@@ -5903,11 +5973,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -155.95268
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -5931,6 +6001,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 632380197}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &632380199 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 632380197}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &640267429
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6373,11 +6454,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 39.036247
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6401,6 +6482,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 705089338}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &705089340 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 705089338}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &719430927
 GameObject:
   m_ObjectHideFlags: 0
@@ -6674,11 +6766,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 29.179663
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6692,6 +6784,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5029224379966135881, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 876062382}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6787,11 +6883,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -115.52639
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6815,6 +6911,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 744674262}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &744674264 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 744674262}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &770748325
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6951,11 +7058,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 59.89221
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -6979,6 +7086,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 789773805}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &789773807 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 789773805}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &792201972
 GameObject:
   m_ObjectHideFlags: 0
@@ -7060,7 +7178,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 128889091407729587, guid: 04e23a90303d557448a2e11bdfe0313a, type: 3}
   injuredKey: {fileID: 73527922}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 549045732}
   keyState: 0
 --- !u!212 &794405589
 SpriteRenderer:
@@ -7534,11 +7652,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 27.894026
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -7562,6 +7680,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 835808292}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &835808294 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 835808292}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &862867290
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7636,11 +7765,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -11.532309
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -7664,6 +7793,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 862867290}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &862867292 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 862867290}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &867120931
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7738,11 +7878,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 48.321434
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -7766,6 +7906,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 867120931}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &867120933 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 867120931}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &872318959
 GameObject:
   m_ObjectHideFlags: 0
@@ -8456,7 +8607,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 2802390101673249198, guid: 32590a20d72146e4c915e447792e1f8b, type: 3}
   injuredKey: {fileID: 2092273003}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 632380199}
   keyState: 0
 --- !u!212 &912175801
 SpriteRenderer:
@@ -8617,7 +8768,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 8220889237160255426, guid: 01dfe5730f4caae409548bd95a71dc32, type: 3}
   injuredKey: {fileID: 892802526}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 509004912}
   keyState: 0
 --- !u!212 &942085477
 SpriteRenderer:
@@ -8814,11 +8965,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -135.95381
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -8842,6 +8993,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1030273199}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1030273201 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1030273199}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1034199886
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8916,11 +9078,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 7.1809163
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -8944,6 +9106,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1034199886}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1034199888 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1034199886}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1034977246
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9080,11 +9253,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -53.95847
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -9108,6 +9281,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1052133871}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1052133873 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1052133871}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1058679374
 GameObject:
   m_ObjectHideFlags: 0
@@ -9158,7 +9342,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -4983721108374671077, guid: 7f28b7ee9bcdb0c41b0a0ace5960c2cf, type: 3}
   injuredKey: {fileID: 1370972895}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 74502542}
   keyState: 0
 --- !u!212 &1058679377
 SpriteRenderer:
@@ -9549,7 +9733,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 4051853549349518899, guid: 74c03c5ef7118c44cb77015ee73b966b, type: 3}
   injuredKey: {fileID: 129416033}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1853655714}
   keyState: 0
 --- !u!212 &1100252761
 SpriteRenderer:
@@ -9822,11 +10006,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -114.81216
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -9850,6 +10034,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1113984584}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1113984586 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1113984584}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1123102517
 GameObject:
   m_ObjectHideFlags: 0
@@ -10181,7 +10376,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -2158441306721915952, guid: 88b24fbdf5bbd1f4a991121cafd461d8, type: 3}
   injuredKey: {fileID: 1068915638}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 6340131}
   keyState: 0
 --- !u!212 &1164342721
 SpriteRenderer:
@@ -10316,11 +10511,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 8.466557
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -10334,6 +10529,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5029224379966135881, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+      propertyPath: m_Camera
+      value: 
+      objectReference: {fileID: 876062382}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10429,11 +10628,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -42.930523
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -10457,6 +10656,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1172776722}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1172776724 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1172776722}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1180904524
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10531,11 +10741,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -74.528725
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -10559,6 +10769,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1180904524}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1180904526 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1180904524}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1183364628
 GameObject:
   m_ObjectHideFlags: 0
@@ -11409,7 +11630,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -5094934733069037180, guid: 5eabe8adeb53f3643aa21f8862acd12d, type: 3}
   injuredKey: {fileID: 695131156}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1930608590}
   keyState: 0
 --- !u!212 &1220924841
 SpriteRenderer:
@@ -11520,7 +11741,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -7590032424596528948, guid: d4950fd1f63f6a3428c27670796529d2, type: 3}
   injuredKey: {fileID: 309233539}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1180904526}
   keyState: 0
 --- !u!212 &1241114348
 SpriteRenderer:
@@ -11631,7 +11852,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -5098722796299924958, guid: ebd57d15ed1214344b035827bd840b6e, type: 3}
   injuredKey: {fileID: 1277550044}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 2049142398}
   keyState: 0
 --- !u!212 &1253826339
 SpriteRenderer:
@@ -12638,11 +12859,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -32.102566
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -12666,6 +12887,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1390386163}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1390386165 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1390386163}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1394419893
 GameObject:
   m_ObjectHideFlags: 0
@@ -12716,7 +12948,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -4910088520043721169, guid: 936f21f6e6a7df349a51c30cab5ce1cf, type: 3}
   injuredKey: {fileID: 812363903}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 789773807}
   keyState: 0
 --- !u!212 &1394419896
 SpriteRenderer:
@@ -12926,11 +13158,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -73.67164
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -12954,6 +13186,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1432644206}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1432644208 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1432644206}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1444212258
 GameObject:
   m_ObjectHideFlags: 0
@@ -13165,11 +13408,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 18.751682
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -13193,6 +13436,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1445309787}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1445309789 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1445309787}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1448860609
 GameObject:
   m_ObjectHideFlags: 0
@@ -13383,7 +13637,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -4234336334418093689, guid: fefa3c3569b9b2a4499dc74906a4cdb7, type: 3}
   injuredKey: {fileID: 2021384367}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1585804735}
   keyState: 0
 --- !u!212 &1456341074
 SpriteRenderer:
@@ -13634,7 +13888,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -4534634967793127557, guid: 9f2d8da44014a5b4f8e2c3410036a77a, type: 3}
   injuredKey: {fileID: 19454308}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1660609043}
   keyState: 0
 --- !u!212 &1502912753
 SpriteRenderer:
@@ -13914,7 +14168,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1532678592
 Transform:
   m_ObjectHideFlags: 0
@@ -14372,11 +14626,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -135.09673
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -14400,6 +14654,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1585804733}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1585804735 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1585804733}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1608309659
 GameObject:
   m_ObjectHideFlags: 0
@@ -14450,7 +14715,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 8579111415464493206, guid: 85d2257e3a914cb40bca0a1a1851dc1b, type: 3}
   injuredKey: {fileID: 1090755823}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1034199888}
   keyState: 0
 --- !u!212 &1608309662
 SpriteRenderer:
@@ -14787,11 +15052,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -13.246495
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -14815,6 +15080,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1660609041}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1660609043 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1660609041}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1666567588
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14927,7 +15203,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 2845491494293411322, guid: 665a883e5273b8a42b4882839ca3f999, type: 3}
   injuredKey: {fileID: 689294507}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1853886045}
   keyState: 0
 --- !u!212 &1725711692
 SpriteRenderer:
@@ -15377,7 +15653,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 2840336364714655594, guid: 385df3ce79508c44da57805d2a93ac5f, type: 3}
   injuredKey: {fileID: 217892458}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1030273201}
   keyState: 0
 --- !u!212 &1803960760
 SpriteRenderer:
@@ -15683,11 +15959,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -63.643635
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -15711,6 +15987,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1845146495}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1845146497 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1845146495}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1853655712
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15785,11 +16072,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -1.9328518
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -15813,6 +16100,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1853655712}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1853655714 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1853655712}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1853886043
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15887,11 +16185,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -84.22818
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -1.2498223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -15915,6 +16213,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1853886043}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1853886045 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1853886043}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1857245257
 GameObject:
   m_ObjectHideFlags: 0
@@ -16151,7 +16460,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -2799025756769327729, guid: 93e12e0579c0bbe4da0f5b87cf8ffc40, type: 3}
   injuredKey: {fileID: 217363031}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1113984586}
   keyState: 0
 --- !u!212 &1884887329
 SpriteRenderer:
@@ -16390,7 +16699,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -5858099061022299432, guid: 2e731da4ba2bf0c43b04c905af235d5e, type: 3}
   injuredKey: {fileID: 1467934510}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 2101940653}
   keyState: 0
 --- !u!212 &1929424485
 SpriteRenderer:
@@ -16541,11 +16850,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -95.67039
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 18.74904
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -16569,6 +16878,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 1930608588}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1930608590 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 1930608588}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1949053604
 GameObject:
   m_ObjectHideFlags: 0
@@ -17440,11 +17760,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -93.9562
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -21.248686
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -17468,6 +17788,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 2049142396}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2049142398 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 2049142396}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &2072911238
 GameObject:
   m_ObjectHideFlags: 0
@@ -17658,7 +17989,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: 2957404852419100943, guid: 80e3e2c290d869d499bb54d4e11090a5, type: 3}
   injuredKey: {fileID: 360365141}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 1445309789}
   keyState: 0
 --- !u!212 &2077451369
 SpriteRenderer:
@@ -18009,11 +18340,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -44.244736
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 38.31936
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -18037,6 +18368,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
   m_PrefabInstance: {fileID: 2101940651}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2101940653 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7562475995758767856, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
+  m_PrefabInstance: {fileID: 2101940651}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &2104580697
 GameObject:
   m_ObjectHideFlags: 0
@@ -18087,7 +18429,7 @@ MonoBehaviour:
   crushPrefab: {fileID: 7981547044684874377, guid: 4c5c286fb7fa6f647a44a6548b03e173, type: 3}
   keycap: {fileID: -2256291859449093197, guid: 222a510227535c645aa4aa24ef5933bd, type: 3}
   injuredKey: {fileID: 1202019072}
-  reparingSlider: {fileID: 0}
+  reparingSlider: {fileID: 867120933}
   keyState: 0
 --- !u!212 &2104580700
 SpriteRenderer:
@@ -18224,11 +18566,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2167001791311079609, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2167001791311079609, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3724154936975290585, guid: 892c61a4a57fbfb4db92712951ff6b28, type: 3}
       propertyPath: m_Pivot.x

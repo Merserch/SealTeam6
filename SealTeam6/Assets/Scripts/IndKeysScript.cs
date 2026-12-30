@@ -21,7 +21,7 @@ public class IndKeysScript : MonoBehaviour
     public Slider reparingSlider;
 
     [HideInInspector] public enum indKeyState{healthy, injured}
-    [HideInInspector] public indKeyState keyState;
+     public indKeyState keyState;
 
     void Start()
     {
@@ -30,34 +30,24 @@ public class IndKeysScript : MonoBehaviour
 
     void Update()
     {
-        if (fallingKeyScript == null)
-        {
-            //do nothing
-            return;
-        }
 
-        if (fallingKeyScript.canBeDestroyed)
+
+        if (fallingKey != null && fallingKeyScript.canBeDestroyed)
         {
             Destroy(fallingKey);
         }
 
-        if (keyIsInjured == true)
+        //healing the key
+        if (keyIsInjured && Keyboard.current[keyTrigger].isPressed)
         {
-            //how to heal it
-            if (Keyboard.current[keyTrigger].isPressed)
+            reparingSlider.value += 1.5f * Time.deltaTime;
+
+            if (reparingSlider.value >= reparingSlider.maxValue)
             {
-                reparingSlider.value += 1.5f * Time.deltaTime;
-
-                if (reparingSlider.value == reparingSlider.maxValue)
-                {
-                    //key has been healed
-                    injuredKey.SetActive(false);
-                    keyState = indKeyState.healthy;
-                    SpawnCrusher();
-
-                    keyIsInjured = false;
-                    reparingSlider.value = 0;
-                }
+                injuredKey.SetActive(false);
+                keyState = indKeyState.healthy;
+                keyIsInjured = false;
+                reparingSlider.value = 0;
             }
         }
     }
