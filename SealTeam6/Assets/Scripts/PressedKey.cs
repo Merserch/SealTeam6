@@ -150,11 +150,16 @@ public class PressedKey : MonoBehaviour
 
             if (hit.gameObject.name == "BugPrefab(Clone)")
             {
-                
+
                 AntAI defaultAntAiScript = hit.GetComponent<AntAI>();
                 defaultAntAiScript.OnSquish();
             }
             else if (hit.gameObject.name == "ArmourBugPrefab(Clone)")
+            {
+                ArmourAntAI armouredAntAiScript = hit.GetComponent<ArmourAntAI>();
+                armouredAntAiScript.OnSquish();
+            }
+            else if (hit.gameObject.name == "NoArmorBugPrefab(Clone)")
             {
                 ArmourAntAI armouredAntAiScript = hit.GetComponent<ArmourAntAI>();
                 armouredAntAiScript.OnSquish();

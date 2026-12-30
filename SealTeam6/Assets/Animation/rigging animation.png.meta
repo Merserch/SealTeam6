@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 8330bf52798130240b3defc088f4f468
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1025193238176791753
+    second: rigging animation_0
+  - first:
+      213: 4291752199836010896
+    second: rigging animation_1
+  - first:
+      213: 1519857414420935909
+    second: rigging animation_2
+  - first:
+      213: -3493741535037557110
+    second: rigging animation_3
+  - first:
+      213: 1143278133434873250
+    second: rigging animation_4
+  - first:
+      213: -2754412299734427442
+    second: rigging animation_5
+  - first:
+      213: 7630382070317285769
+    second: rigging animation_6
+  - first:
+      213: 7900102507181910126
+    second: rigging animation_7
+  - first:
+      213: -4025568969580546777
+    second: rigging animation_8
+  - first:
+      213: 4311965066316722643
+    second: rigging animation_9
+  - first:
+      213: 6727381914259703662
+    second: rigging animation_10
+  - first:
+      213: 2994434482859206946
+    second: rigging animation_11
+  - first:
+      213: 8958722248391432289
+    second: rigging animation_12
+  - first:
+      213: -6431972735838108813
+    second: rigging animation_13
+  - first:
+      213: 6731894603588251968
+    second: rigging animation_14
+  - first:
+      213: 4895712951333168323
+    second: rigging animation_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: rigging animation_0
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1347
+        width: 545
+        height: 723
+      alignment: 9
+      pivot: {x: 0.49647218, y: 0.29789463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccf8a381d73a3e00800000000000000
+      internalID: 1025193238176791753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_1
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 1674
+        width: 85
+        height: 48
+      alignment: 9
+      pivot: {x: 0.9384134, y: 0.2880427}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0990a3713ed5f8b30800000000000000
+      internalID: 4291752199836010896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_2
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1674
+        width: 84
+        height: 48
+      alignment: 9
+      pivot: {x: 0.021555582, y: 0.28885904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4bdcf044e971510800000000000000
+      internalID: 1519857414420935909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_3
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 1349
+        width: 256
+        height: 722
+      alignment: 9
+      pivot: {x: 0.49605465, y: 0.31679663}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86fe03a59cb38fc0800000000000000
+      internalID: -3493741535037557110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_4
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1628
+        width: 75
+        height: 44
+      alignment: 9
+      pivot: {x: 0.9989551, y: 0.7489458}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a57bdea76dbddf00800000000000000
+      internalID: 1143278133434873250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_5
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 1628
+        width: 75
+        height: 44
+      alignment: 9
+      pivot: {x: 0.035349935, y: 0.62579626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8dc5d5b9c56c9d0800000000000000
+      internalID: -2754412299734427442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_6
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 1357
+        width: 545
+        height: 279
+      alignment: 9
+      pivot: {x: 0.5, y: 0.7536114}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98185c1c01094e960800000000000000
+      internalID: 7630382070317285769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_7
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 229
+        width: 507
+        height: 986
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6820cdaf5dc2ad60800000000000000
+      internalID: 7900102507181910126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_8
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 580
+        width: 93
+        height: 126
+      alignment: 9
+      pivot: {x: 0.866314, y: 0.13666208}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725f05db95e4228c0800000000000000
+      internalID: -4025568969580546777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_9
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 580
+        width: 94
+        height: 126
+      alignment: 9
+      pivot: {x: 0.15007895, y: 0.1263796}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1b3bdc16d27db30800000000000000
+      internalID: 4311965066316722643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_10
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 316
+        width: 440
+        height: 336
+      alignment: 9
+      pivot: {x: 0.49999973, y: 0.84280217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6746d335367c5d50800000000000000
+      internalID: 6727381914259703662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_11
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 229
+        width: 426
+        height: 986
+      alignment: 9
+      pivot: {x: 0.50441915, y: 0.3816285}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229e0060c4e5e8920800000000000000
+      internalID: 2994434482859206946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_12
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 386
+        width: 72
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5326309, y: 0.50000036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16892c86b66c35c70800000000000000
+      internalID: 8958722248391432289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_13
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 386
+        width: 71
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3734f53ffda0db6a0800000000000000
+      internalID: -6431972735838108813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_14
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 287
+        width: 57
+        height: 94
+      alignment: 9
+      pivot: {x: 0.71926826, y: 0.881882}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0413f30997e7c6d50800000000000000
+      internalID: 6731894603588251968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: rigging animation_15
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 285
+        width: 54
+        height: 94
+      alignment: 9
+      pivot: {x: 0.3259639, y: 0.8499217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c42e7a9df011f340800000000000000
+      internalID: 4895712951333168323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5affc0d5fb797b341bf8feb750a6a13c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      rigging animation_0: 1025193238176791753
+      rigging animation_1: 4291752199836010896
+      rigging animation_10: 6727381914259703662
+      rigging animation_11: 2994434482859206946
+      rigging animation_12: 8958722248391432289
+      rigging animation_13: -6431972735838108813
+      rigging animation_14: 6731894603588251968
+      rigging animation_15: 4895712951333168323
+      rigging animation_2: 1519857414420935909
+      rigging animation_3: -3493741535037557110
+      rigging animation_4: 1143278133434873250
+      rigging animation_5: -2754412299734427442
+      rigging animation_6: 7630382070317285769
+      rigging animation_7: 7900102507181910126
+      rigging animation_8: -4025568969580546777
+      rigging animation_9: 4311965066316722643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -8,8 +8,8 @@ public class ArmourAntAI : MonoBehaviour
 
     public float minTimeUntilAttack;
     public float maxTimeUntilAttack;
-    private float timeUntilAttack;
-    private float timeSinceSpawnIn;
+    [HideInInspector] public float timeUntilAttack;
+    [HideInInspector] public float timeSinceSpawnIn;
 
     private enum bugState { walking, idle }
     private bugState currentBugState;
@@ -18,11 +18,11 @@ public class ArmourAntAI : MonoBehaviour
 
     public float idleTime;
 
-    public Sprite armourBugInjured;
+    public GameObject injuredArmourBugPrefab;
     public GameObject squishArmourBugPrefab;
     public GameObject deadSprite;
 
-    private int armourBugLife = 2;
+    [HideInInspector] public int armourBugLife = 2;
 
     public AudioManager audioScript;
     public InputTracker inputScript;
@@ -114,11 +114,20 @@ public class ArmourAntAI : MonoBehaviour
 
         if (armourBugLife == 1)
         {
-            armourSR.sprite = armourBugInjured;
-            baseSpeed += baseSpeed + 2;
+            //instantiate injured bug
+            GameObject spawningInjuredBug = Instantiate(injuredArmourBugPrefab, transform.position, Quaternion.identity);
+            ArmourAntAI injuredBugAiScript = spawningInjuredBug.GetComponent<ArmourAntAI>();
+            injuredBugAiScript.baseSpeed = baseSpeed + 2;
+            injuredBugAiScript.armourBugLife = 1;
+            injuredBugAiScript.audioScript = audioScript;
+            injuredBugAiScript.inputScript = inputScript;
+            injuredBugAiScript.timeUntilAttack = timeUntilAttack;
+            injuredBugAiScript.timeSinceSpawnIn = timeSinceSpawnIn;
 
             //make them invinsible for a second or two
-            StartCoroutine(invinsibleTimer());
+            injuredBugAiScript.StartCoroutine(injuredBugAiScript.invinsibleTimer());
+
+            Destroy(gameObject);
         }
         if (armourBugLife == 0)
         {
