@@ -121,6 +121,7 @@ public class GameState : MonoBehaviour
                     //turn off round controller
                     RoundControllerGameObject.SetActive(false);
 
+                    transitionNumber = 5;
                 }
 
                 break;

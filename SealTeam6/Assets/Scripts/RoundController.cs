@@ -177,6 +177,9 @@ public class RoundController : MonoBehaviour
 
             currentScoreCounterNumber = 0;
 
+            TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
+            currentScoreText.text = "00";
+
             //DO NOT CONTINUE DOWN THE SCRIPT
             return;
         }
@@ -227,7 +230,6 @@ public class RoundController : MonoBehaviour
                 currentScoreCounterNumber++;
                 if (gameStateScript.currentGameState == GameStates.roundFour)
                 {
-                    currentScoreCounterNumber += 1 * Time.deltaTime;
                     TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
                     currentScoreText.text = "" + Mathf.Round(currentScoreCounterNumber);
 
