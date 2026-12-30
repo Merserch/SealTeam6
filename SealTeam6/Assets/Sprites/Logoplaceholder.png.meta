@@ -1,0 +1,217 @@
+fileFormatVersion: 2
+guid: 0615b5eed76c6f9429f3c9eb09ed7c7e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8614780412373295147
+    second: Logoplaceholder_0
+  - first:
+      213: -8022596337770052171
+    second: Logoplaceholder_1
+  - first:
+      213: 2345702089949815834
+    second: Logoplaceholder_2
+  - first:
+      213: 3969448685475559348
+    second: Logoplaceholder_3
+  - first:
+      213: -1516454921063985141
+    second: Logoplaceholder_4
+  - first:
+      213: -2736112124080102915
+    second: Logoplaceholder_5
+  - first:
+      213: 1982728255474363525
+    second: Logoplaceholder_6
+  - first:
+      213: -8843386390071803837
+    second: Logoplaceholder_7
+  - first:
+      213: 6593957250503086084
+    second: Logoplaceholder_8
+  - first:
+      213: -370794329909802538
+    second: Logoplaceholder_9
+  - first:
+      213: -8392172224597918926
+    second: Logoplaceholder_10
+  - first:
+      213: -647224010577746979
+    second: Logoplaceholder_11
+  - first:
+      213: -3293560318137789628
+    second: Logoplaceholder_12
+  - first:
+      213: -6050594284716923959
+    second: Logoplaceholder_13
+  - first:
+      213: 394195605289374919
+    second: Logoplaceholder_14
+  - first:
+      213: 3518852592965554682
+    second: Logoplaceholder_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logoplaceholder_0
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1789
+        width: 3143
+        height: 336
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20e0895429dd8770800000000000000
+      internalID: 8614780412373295147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dc2c99001003b1844967cf73305e771e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Logoplaceholder_0: 8614780412373295147
+      Logoplaceholder_1: -8022596337770052171
+      Logoplaceholder_10: -8392172224597918926
+      Logoplaceholder_11: -647224010577746979
+      Logoplaceholder_12: -3293560318137789628
+      Logoplaceholder_13: -6050594284716923959
+      Logoplaceholder_14: 394195605289374919
+      Logoplaceholder_15: 3518852592965554682
+      Logoplaceholder_16: 1452799490
+      Logoplaceholder_2: 2345702089949815834
+      Logoplaceholder_3: 3969448685475559348
+      Logoplaceholder_4: -1516454921063985141
+      Logoplaceholder_5: -2736112124080102915
+      Logoplaceholder_6: 1982728255474363525
+      Logoplaceholder_7: -8843386390071803837
+      Logoplaceholder_8: 6593957250503086084
+      Logoplaceholder_9: -370794329909802538
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

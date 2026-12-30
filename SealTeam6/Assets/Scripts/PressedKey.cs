@@ -87,27 +87,31 @@ public class PressedKey : MonoBehaviour
         {
             if(timer > retractTime)
             {
-                if(timer > pauseTime + retractTime)                     //   vvv THE TIMELINE vvv
+                if(timer > pauseTime + retractTime)   //vvv THE TIMELINE vvv
                 {
-                                                                        //falling "animation"
+                    //falling "animation"
                     sizeCurrent -= scalingDownTime * Time.deltaTime;
                     color.a += transparencyIn * Time.deltaTime;
                 }
                 else
                 {
-                                                                        //pause for this duration
-
+                    //pause for this duration
                     //sure up the values to the correct size and fully opaque
                     if(transform.localScale != pressedSizeCoverted)
-                    {transform.localScale = pressedSizeCoverted;}
+                    {
+                        transform.localScale = pressedSizeCoverted;
+                    }
 
                     if (sprite.color.a != 1f)
-                    {color.a = 1f;}
-                                                                        //after suring those up, check for bugs
-                    if (!bugsChecked)
-                                                                        { colider.enabled = true; BugCheck(); bugsChecked = true; }
-                    
+                    {
+                        color.a = 1f;
+                    }
 
+                    //after suring those up, check for bugs
+                    if (!bugsChecked)
+                    { 
+                        colider.enabled = true; BugCheck(); bugsChecked = true; 
+                    }
                     //then nothing will happen
                         
                 }
@@ -115,8 +119,11 @@ public class PressedKey : MonoBehaviour
             else
             {
                 if(bugsChecked)
-                                                                               { colider.enabled = false; bugsChecked = false; }
-                                                                        //retract "animation"
+                { 
+                    colider.enabled = false; bugsChecked = false; 
+                }
+
+                //retract "animation"
                 sizeCurrent += scalingUpTime * Time.deltaTime;
                 color.a -= transparencyOut * Time.deltaTime;
             }
@@ -133,28 +140,31 @@ public class PressedKey : MonoBehaviour
         transform.localScale = new Vector3(sizeCurrent, sizeCurrent, sizeCurrent);
     }
 
-    //private void OnCollisionStay2D(Collision2D collision)
-    //{
-    //    if (!collision.gameObject.CompareTag(targetTag)) return;         //colliding with anything beside an enemy returns nothing
-    //    UnityEngine.Debug.Log("I couldn't destroy you...");
-
-    //    if (!collision.gameObject.CompareTag(null)) return;         //colliding with anything beside an enemy returns nothing
-    //    UnityEngine.Debug.Log("Nothing there.");
-
-    //    Destroy(collision.gameObject);                        //colliding destroys the enemy
-    //    UnityEngine.Debug.Log("I want to destroy you!");
-
-    //}
-
     void BugCheck()
     {
         Collider2D[] hits = Physics2D.OverlapBoxAll(colider.transform.position, colider.size, 0f, enemyLayer);
-        UnityEngine.Debug.Log("Found " + hits.Length + " bug(s)!");
+        //UnityEngine.Debug.Log("Found " + hits.Length + " bug(s)!");
         foreach (Collider2D hit in hits)
         {
-            AntAI defaultAntAiScript = hit.GetComponent<AntAI>();
-            defaultAntAiScript.OnSquish();
+            UnityEngine.Debug.Log(hit.gameObject.name);
 
+            if (hit.gameObject.name == "BugPrefab(Clone)")
+            {
+
+                AntAI defaultAntAiScript = hit.GetComponent<AntAI>();
+                defaultAntAiScript.OnSquish();
+            }
+            else if (hit.gameObject.name == "ArmourBugPrefab(Clone)")
+            {
+                ArmourAntAI armouredAntAiScript = hit.GetComponent<ArmourAntAI>();
+                armouredAntAiScript.OnSquish();
+            }
+            else if (hit.gameObject.name == "NoArmorBugPrefab(Clone)")
+            {
+                ArmourAntAI armouredAntAiScript = hit.GetComponent<ArmourAntAI>();
+                armouredAntAiScript.OnSquish();
+            }
+            
         }
     }
 }

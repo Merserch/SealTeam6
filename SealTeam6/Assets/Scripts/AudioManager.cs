@@ -81,31 +81,24 @@ public class AudioManager : MonoBehaviour
     }
 
 
-    private void Update()
-    {
-        if (Keyboard.current.aKey.wasPressedThisFrame)
-        {
-            int check = Random.Range(0, 100);
-            if (check <= screamChance)
-            {
-                Debug.Log("I rolled for a scream!");
-                PlayScream();
+    //private void Update()
+    //{
+    //    if(Keyboard.current.aKey.wasPressedThisFrame)
+    //    {
+    //        int check = Random.Range(0, 100);
+    //        if (check <= screamChance)
+    //        {
+    //            Debug.Log("I rolled for a scream!");
+    //            PlayScream();
 
-            }
-            else
-            {
-                Debug.Log("I rolled for a crush!");
-                PlayCrush();
-            }
-
-        }
-
-        if (Keyboard.current.sKey.wasPressedThisFrame)
-        {
-            Debug.Log("I'm biting the board!");
-            PlayEating();
-        }
-    }
+    //        } else
+    //        {
+    //            Debug.Log("I rolled for a crush!");
+    //            PlayCrush();
+    //        }
+            
+    //    }
+    //}
 
     public void SFXSquish()
     {

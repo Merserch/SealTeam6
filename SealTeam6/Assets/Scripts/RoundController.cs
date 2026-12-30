@@ -6,6 +6,9 @@ using Unity.VisualScripting;
 
 public class RoundController : MonoBehaviour
 {
+    [Header("Scripts Needed")]
+    public AudioManager audioScript;
+    public InputTracker inputScript;
 
     //list and arraylist
     [Header("List of all bugs")]
@@ -26,46 +29,44 @@ public class RoundController : MonoBehaviour
     //this will change based on the values set in gamestate
     private int numberOfWaves;
     private int timeBetweenWaves;
-    private int bugInWaves;
     private float minTimeBetweenWaves;
     private float maxTimeBetweenWaves;
-    private int percentOfSpawningDefaultBug;
-    private int percentOfSpawningArmourBug;
+    private int numberOfDefaultBugsPerWave;
+    private int numberOfArmourBugsPerWave;
 
     [Header("Round One Variables")]
     public int numberOfWavesRoundOne;
     public float minTimeBetweenWavesRoundOne;
     public float maxTimeBetweenWavesRoundOne;
-    public int bugInWavesRoundOne;
     public int maxNumberOfKeysBrokenRoundOne;
-    [Header("Make these int out of 10 and add to 10 please")]
-    public int percentOfSpawningDefaultBugRoundOne;
-    public int percentOfSpawningArmourBugRoundOne;
+    [Header("How many of each bug type per wave")]
+    public int numberOfDefaultBugsPerWaveRoundOne;
+    public int numberOfArmourBugsPerWaveRoundOne;
 
     [Header("Round Two Variables")]
     public int numberOfWavesRoundTwo;
     public float minTimeBetweenWavesRoundTwo;
     public float maxTimeBetweenWavesRoundTwo;
-    public int bugInWavesRoundTwo;
     public int maxNumberOfKeysBrokenRoundTwo;
-    [Header("Make these int out of 10 and add to 10 please")]
-    public int percentOfSpawningDefaultBugRoundTwo;
-    public int percentOfSpawningArmourBugRoundTwo;
+    [Header("How many of each bug type per wave")]
+    public int numberOfDefaultBugsPerWaveRoundTwo;
+    public int numberOfArmourBugsPerWaveRoundTwo;
 
     [Header("Round Three Variables")]
     public int numberOfWavesRoundThree;
     public float minTimeBetweenWavesRoundThree;
     public float maxTimeBetweenWavesRoundThree;
-    public int bugInWavesRoundThree;
     public int maxNumberOfKeysBrokenRoundThree;
-    [Header("Make these int out of 10 and add to 10 please")]
-    public int percentOfSpawningDefaultBugRoundThree;
-    public int percentOfSpawningArmourBugRoundThree;
+    [Header("How many of each bug type per wave")]
+    public int numberOfDefaultBugsPerWaveRoundThree;
+    public int numberOfArmourBugsPerWaveRoundThree;
 
     //used for tracking the waves
     private int currentWave;
     private float timeUntilNextWave;
     private float timeSinceLastWave;
+    private int numberOfDefaultBugsSpawned;
+    private int numberOfArmourBugsSpawned;
 
     void Start()
     {
@@ -89,6 +90,9 @@ public class RoundController : MonoBehaviour
             }
             else
             {
+                //reset all the numbers for the waves
+                numberOfDefaultBugsSpawned = 0;
+                numberOfArmourBugsSpawned = 0;
                 timeSinceLastWave = 0;
                 StartCoroutine(SpawningBugs());
             }
@@ -100,6 +104,9 @@ public class RoundController : MonoBehaviour
             if (bugs.Count == 0) //all bugs have been destroyed
             {
                 Debug.Log("all bugs are dead");
+
+                //add a few second gap here with coroutine  (maybe particle effects too?)
+
                 gameStateScript.currentGameState = GameState.GameStates.transition;
                 gameStateScript.OnGameStateSwitch();
             }
@@ -127,11 +134,9 @@ public class RoundController : MonoBehaviour
                 minTimeBetweenWaves = minTimeBetweenWavesRoundOne; //the minimum time between rounds
                 maxTimeBetweenWaves = maxTimeBetweenWavesRoundOne; //the maximum time between rounds
 
-                bugInWaves = bugInWavesRoundOne; //the amount of bugs in each individual wave
-
-                //the percent of spawning each kind of bug (Out of 10, integers)
-                percentOfSpawningDefaultBug = percentOfSpawningDefaultBugRoundOne; //default bug
-                percentOfSpawningArmourBug = percentOfSpawningArmourBugRoundOne; //armour bug
+                //how many of each bug type per wave
+                numberOfDefaultBugsPerWave = numberOfDefaultBugsPerWaveRoundOne; //default bug
+                numberOfArmourBugsPerWave = numberOfArmourBugsPerWaveRoundOne; //armour bug
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
                 currentWave = 0; //reset wave counter
@@ -142,11 +147,10 @@ public class RoundController : MonoBehaviour
                 numberOfWaves = numberOfWavesRoundTwo;
                 minTimeBetweenWaves = minTimeBetweenWavesRoundTwo;
                 maxTimeBetweenWaves = maxTimeBetweenWavesRoundTwo;
-                bugInWaves = bugInWavesRoundTwo;
 
-                //the percent of spawning each kind of bug (Out of 10, integers)
-                percentOfSpawningDefaultBug = percentOfSpawningDefaultBugRoundTwo; //default bug
-                percentOfSpawningArmourBug = percentOfSpawningArmourBugRoundTwo; //armour bug
+                //how many of each bug type per wave
+                numberOfDefaultBugsPerWave = numberOfDefaultBugsPerWaveRoundTwo; //default bug
+                numberOfArmourBugsPerWave = numberOfArmourBugsPerWaveRoundTwo; //armour bug
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
                 currentWave = 0; //reset wave counter
@@ -157,11 +161,10 @@ public class RoundController : MonoBehaviour
                 numberOfWaves = numberOfWavesRoundThree;
                 minTimeBetweenWaves = minTimeBetweenWavesRoundThree;
                 maxTimeBetweenWaves = maxTimeBetweenWavesRoundThree;
-                bugInWaves = bugInWavesRoundThree;
 
-                //the percent of spawning each kind of bug (Out of 10, integers)
-                percentOfSpawningDefaultBug = percentOfSpawningDefaultBugRoundThree; //default bug
-                percentOfSpawningArmourBug = percentOfSpawningArmourBugRoundThree; //armour bug
+                //how many of each bug type per wave
+                numberOfDefaultBugsPerWave = numberOfDefaultBugsPerWaveRoundThree; //default bug
+                numberOfArmourBugsPerWave = numberOfArmourBugsPerWaveRoundThree; //armour bug
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
                 currentWave = 0; //reset wave counter
@@ -174,14 +177,37 @@ public class RoundController : MonoBehaviour
     {
         timeUntilNextWave = Random.Range(minTimeBetweenWaves, maxTimeBetweenWaves + 0.1f);
 
-        for (int i = 0; i < bugInWaves; i++)
+        for (int i = 0; i < (numberOfArmourBugsPerWave + numberOfDefaultBugsPerWave); i++)
         {
-            int spawnPos = Random.Range(0, spawnLocations.Length);
-            GameObject spawnedBug = Instantiate(defaultBug, spawnLocations[spawnPos].transform.position, Quaternion.identity);
-            bugs.Add(spawnedBug);
+            int defaultBugSpawnPos = Random.Range(0, spawnLocations.Length);
 
+            if (numberOfDefaultBugsSpawned < numberOfDefaultBugsPerWave) //spawn DEFAULT BUG
+            {
+                numberOfDefaultBugsSpawned++;
+                GameObject spawnedBug = Instantiate(defaultBug, spawnLocations[defaultBugSpawnPos].transform.position, Quaternion.identity);
+                AntAI spawnedBugScript = spawnedBug.GetComponent<AntAI>();
+                spawnedBugScript.audioScript = audioScript;
+                spawnedBugScript.inputScript = inputScript;
+
+                bugs.Add(spawnedBug);
+            }
+
+            int armourBugspawnPos = Random.Range(0, spawnLocations.Length);
+
+            if (numberOfArmourBugsSpawned < numberOfArmourBugsPerWave)
+            {
+                numberOfArmourBugsSpawned++;
+                GameObject spawnedArmourBug = Instantiate(armourBug, spawnLocations[defaultBugSpawnPos].transform.position, Quaternion.identity);
+                ArmourAntAI spawnedBugScript = spawnedArmourBug.GetComponent<ArmourAntAI>();
+                spawnedBugScript.audioScript = audioScript;
+                spawnedBugScript.inputScript = inputScript;
+
+                bugs.Add(spawnedArmourBug);
+            }
+
+            
             // bugs spawned per wave / time to next wave (-0.5 to give a breather until the next wave) = the delay between bug spawns
-            yield return new WaitForSeconds((timeUntilNextWave - 0.5f) / bugInWaves);
+            yield return new WaitForSeconds((timeUntilNextWave - 0.5f) / (numberOfArmourBugsPerWave + numberOfDefaultBugsPerWave));
            
         }
         yield return null;

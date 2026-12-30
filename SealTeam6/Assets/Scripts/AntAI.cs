@@ -1,9 +1,15 @@
 using System.Collections;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class AntAI : MonoBehaviour
 {
     public float baseSpeed;
+
+    public float minTimeUntilAttack;
+    public float maxTimeUntilAttack;
+    private float timeUntilAttack;
+    private float timeSinceSpawnIn;
 
     private enum bugState {walking, idle}
     private bugState currentBugState;
@@ -15,18 +21,22 @@ public class AntAI : MonoBehaviour
     public GameObject squishDefaultBugPrefab;
     public GameObject deadSprite;
 
+    public AudioManager audioScript;
+    public InputTracker inputScript;
+
     void Start()
     {
         currentBugState = bugState.walking;
         OnBugStateSwitch();
-
+        timeUntilAttack = Random.Range(minTimeUntilAttack, maxTimeUntilAttack);
+        timeSinceSpawnIn = 0;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
-        if (Vector2.Distance(transform.position, moveToPoint) < 0.1 && currentBugState == bugState.walking)
+        //MOVEMENT
+        if (Vector2.Distance(transform.position, moveToPoint) < 0.3 && currentBugState == bugState.walking)
         {
             //Debug.Log("bug has reached destination");
             //idle for a bit then switch back to walking
@@ -50,14 +60,21 @@ public class AntAI : MonoBehaviour
                     return;
                 }
             }
-           
-            Vector2 direction = (Vector3)moveToPoint - transform.position;
-            direction.Normalize();
-            transform.position += (Vector3)direction * baseSpeed * Time.deltaTime;
             
-                
+            Vector2 direction = (Vector3)moveToPoint - transform.position;
+            transform.up = direction;
+            direction.Normalize();
+            transform.position += (Vector3)direction * baseSpeed * Time.deltaTime;    
         }
 
+        //ATTACKING
+        timeSinceSpawnIn += Time.deltaTime;
+        if (timeSinceSpawnIn > timeUntilAttack)
+        {
+            //do attack
+            Attack();
+            timeSinceSpawnIn = 0;
+        }
         
     }
 
@@ -86,6 +103,9 @@ public class AntAI : MonoBehaviour
         //do something
         Instantiate(deadSprite, transform.position, Quaternion.identity);
         Instantiate(squishDefaultBugPrefab, transform.position, Quaternion.identity);
+        
+        audioScript.SFXSquish();
+        
         Destroy(gameObject);
     }
 
@@ -126,6 +146,26 @@ public class AntAI : MonoBehaviour
         //debug for clearity
         //Debug.Log("idle timer ended");
         yield return null;
+    }
+
+    public void Attack()
+    {
+        float closestKey = float.PositiveInfinity;
+        int closestKeyIndex = inputScript.keys.Length + 1;
+        //find closest key, injure it
+        for (int i = 0; i < inputScript.keys.Length; i++)
+        {
+            float thisKeysDistance = Vector2.Distance(transform.position, inputScript.keys[i].transform.position);
+            if (thisKeysDistance < closestKey)
+            {
+                closestKey = thisKeysDistance;
+                closestKeyIndex = i;
+            }
+        }
+
+        IndKeysScript keyToDestroyScript = inputScript.keys[closestKeyIndex].GetComponent<IndKeysScript>();
+        keyToDestroyScript.keyState = IndKeysScript.indKeyState.injured;
+        keyToDestroyScript.SpawnCrusher();
     }
 
 }
