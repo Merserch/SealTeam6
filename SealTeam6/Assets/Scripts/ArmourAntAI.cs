@@ -135,7 +135,7 @@ public class ArmourAntAI : MonoBehaviour
         if (armourBugLife == 0)
         {
             Instantiate(squishArmourBugPrefab, transform.position, Quaternion.identity);
-            Instantiate(deadSprite, transform.position, Quaternion.identity);
+            Instantiate(deadSprite, transform.position, transform.rotation);
             audioScript.SFXSquish();
             Destroy(gameObject);
         }
