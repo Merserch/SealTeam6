@@ -151,10 +151,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b1de2c5bec965244a27f3db6aeb3df8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AntAI
-  baseSpeed: 3
-  minTimeUntilAttack: 3
-  maxTimeUntilAttack: 6
-  idleTime: 0.2
+  baseSpeed: 5
+  minTimeUntilAttack: 4
+  maxTimeUntilAttack: 8
+  idleTime: 0
   squishDefaultBugPrefab: {fileID: 3041351340454100171, guid: 510288e40caf98f4e9d446024ddfac34, type: 3}
   deadSprite: {fileID: 6896867358007658229, guid: cc06c018fadb4c9498de8ce2459af9e5, type: 3}
   audioScript: {fileID: 0}

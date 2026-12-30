@@ -66,6 +66,7 @@ public class ArmourAntAI : MonoBehaviour
             }
 
             Vector2 direction = (Vector3)moveToPoint - transform.position;
+            transform.up = direction;
             direction.Normalize();
             transform.position += (Vector3)direction * baseSpeed * Time.deltaTime;
 

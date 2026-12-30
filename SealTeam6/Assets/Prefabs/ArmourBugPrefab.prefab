@@ -152,8 +152,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArmourAntAI
   baseSpeed: 2
-  minTimeUntilAttack: 5
-  maxTimeUntilAttack: 8
+  minTimeUntilAttack: 10
+  maxTimeUntilAttack: 20
   idleTime: 0
   armourBugInjured: {fileID: 7503645644102743293, guid: cfe70db63c1ff2e4f8a5fab73e3124cb, type: 3}
   squishArmourBugPrefab: {fileID: 363829859023139994, guid: 15de23ac9ddb8dc4296a6fd263edbd22, type: 3}

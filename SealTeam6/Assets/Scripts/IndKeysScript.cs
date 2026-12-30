@@ -30,8 +30,6 @@ public class IndKeysScript : MonoBehaviour
 
     void Update()
     {
-
-
         if (fallingKey != null && fallingKeyScript.canBeDestroyed)
         {
             Destroy(fallingKey);

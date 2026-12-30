@@ -1,4 +1,5 @@
 using System.Collections;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class AntAI : MonoBehaviour
@@ -35,7 +36,7 @@ public class AntAI : MonoBehaviour
     void Update()
     {
         //MOVEMENT
-        if (Vector2.Distance(transform.position, moveToPoint) < 0.1 && currentBugState == bugState.walking)
+        if (Vector2.Distance(transform.position, moveToPoint) < 0.3 && currentBugState == bugState.walking)
         {
             //Debug.Log("bug has reached destination");
             //idle for a bit then switch back to walking
@@ -59,8 +60,9 @@ public class AntAI : MonoBehaviour
                     return;
                 }
             }
-           
+            
             Vector2 direction = (Vector3)moveToPoint - transform.position;
+            transform.up = direction;
             direction.Normalize();
             transform.position += (Vector3)direction * baseSpeed * Time.deltaTime;    
         }
