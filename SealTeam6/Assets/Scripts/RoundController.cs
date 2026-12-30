@@ -1,7 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using static GameState;
 using static IndKeysScript;
 
 public class RoundController : MonoBehaviour
@@ -23,6 +25,15 @@ public class RoundController : MonoBehaviour
     [Header("Bug Prefabs")]
     public GameObject defaultBug;
     public GameObject armourBug;
+    public GameObject paperTransitionPrefab;
+
+    //Scoreboard
+    [Header("Scoreboard")]
+    public GameObject highScoreCounter;
+    public GameObject currentScoreCounter;
+
+    [HideInInspector] public float highscoreCounterNumber;
+    [HideInInspector] public float currentScoreCounterNumber;
 
 
     //this will change based on the values set in gamestate
@@ -113,6 +124,7 @@ public class RoundController : MonoBehaviour
     private int numberOfDefaultBugsSpawned;
     private int numberOfArmourBugsSpawned;
 
+
     [Header("Controller for the slider")]
     public Slider slider;
     [HideInInspector] public int destroyedKeys;
@@ -137,6 +149,9 @@ public class RoundController : MonoBehaviour
             gameStateScript.currentGameState = GameState.GameStates.failState;
             gameStateScript.OnGameStateSwitch();
 
+            //play failure music
+            audioScript.PlayMusic(audioScript.theFateOfTheBoard);
+
             //DESTROY ALL BUGS
             for (int i = bugs.Count - 1; i >= 0; --i)
             {
@@ -155,6 +170,8 @@ public class RoundController : MonoBehaviour
 
             timeSinceLastWave = 0;
             destroyedKeys = 0;
+
+            currentScoreCounterNumber = 0;
 
             //DO NOT CONTINUE DOWN THE SCRIPT
             return;
@@ -190,8 +207,9 @@ public class RoundController : MonoBehaviour
 
                 //add a few second gap here with coroutine  (maybe particle effects too?)
 
-                gameStateScript.currentGameState = GameState.GameStates.transition;
-                gameStateScript.OnGameStateSwitch();
+                //coroutine to start transition anim
+                StartCoroutine(paperAnim());
+                
             }
         }
 
@@ -202,6 +220,22 @@ public class RoundController : MonoBehaviour
             if (bugs[i] == null)
             {
                 bugs.Remove(bugs[i]);
+                currentScoreCounterNumber++;
+                if (gameStateScript.currentGameState == GameStates.roundFour)
+                {
+                    currentScoreCounterNumber += 1 * Time.deltaTime;
+                    TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
+                    currentScoreText.text = "" + Mathf.Round(currentScoreCounterNumber);
+
+                    if (currentScoreCounterNumber > highscoreCounterNumber)
+                    {
+                        highscoreCounterNumber = currentScoreCounterNumber;
+
+                        TextMeshProUGUI highscoreText = highScoreCounter.GetComponent<TextMeshProUGUI>();
+                        highscoreText.text = "" + Mathf.Round(highscoreCounterNumber);
+                    }
+
+                }
             }
         }  
     }
@@ -293,6 +327,7 @@ public class RoundController : MonoBehaviour
 
                 timeUntilNextWave = 0; //this is set to 0 so the first wave spawns right away
                 currentWave = 0; //reset wave counter
+                currentScoreCounterNumber = 0; //start score at 0
 
                 break;
         }
@@ -351,6 +386,15 @@ public class RoundController : MonoBehaviour
         }
         yield return null;
 
+    }
+
+    public IEnumerator paperAnim()
+    {
+        yield return new WaitForSeconds(1f);
+        Instantiate(paperTransitionPrefab, transform.position, Quaternion.identity);
+        yield return new WaitForSeconds(1f);
+        gameStateScript.currentGameState = GameState.GameStates.transition;
+        gameStateScript.OnGameStateSwitch();
     }
 
 }

@@ -9,7 +9,7 @@ public class TutorialOne : MonoBehaviour
 
     public UnityEvent StartRoundOne;
 
-    private bool buttonClicked;
+    [HideInInspector] public bool buttonClicked;
 
     void Start()
     {
@@ -23,8 +23,9 @@ public class TutorialOne : MonoBehaviour
         {
             if (Keyboard.current.sKey.wasPressedThisFrame)
             {
-                AntAI bugScript = bugToDestroy.GetComponent<AntAI>();
+                TutorialBug bugScript = bugToDestroy.GetComponent<TutorialBug>();
                 bugScript.OnSquish();
+                bugToDestroy.SetActive(false);
                 StartCoroutine(WaitOneSecond());
             }
         }

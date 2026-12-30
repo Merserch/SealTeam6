@@ -106,7 +106,8 @@ public class AntAI : MonoBehaviour
     public void OnSquish()
     {
         //do something
-        Instantiate(deadSprite, transform.position, Quaternion.identity);
+        Instantiate(deadSprite, transform.position, transform.rotation);
+
         Instantiate(squishDefaultBugPrefab, transform.position, Quaternion.identity);
         
         audioScript.SFXSquish();

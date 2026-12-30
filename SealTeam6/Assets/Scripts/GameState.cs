@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -14,12 +15,16 @@ public class GameState : MonoBehaviour
     public GameObject transitionTwo;
     public GameObject transitionThree;
     public GameObject transitionFour;
+    public GameObject highScoreCounter;
+    public GameObject currentScoreCounter;
 
 
     [Header("The Tutorials")]
     public GameObject tutorialOne;
     public GameObject tutorialTwo;
     public GameObject inputScriptHolder;
+
+    public AudioManager audioScript;
 
     int transitionNumber;
 
@@ -37,6 +42,25 @@ public class GameState : MonoBehaviour
         OnGameStateSwitch();
 
         transitionNumber = 1;
+    }
+
+    void Update()
+    {
+        //if (currentGameState == GameStates.roundFour)
+        //{
+        //    currentScoreCounterNumber += 1 * Time.deltaTime;
+        //    TextMeshProUGUI currentScoreText = currentScoreCounter.GetComponent<TextMeshProUGUI>();
+        //    currentScoreText.text = "currentScore: " + Mathf.Round(currentScoreCounterNumber);
+
+        //    if (currentScoreCounterNumber > highscoreCounterNumber)
+        //    {
+        //        highscoreCounterNumber = currentScoreCounterNumber;
+
+        //        TextMeshProUGUI highscoreText = highScoreCounter.GetComponent<TextMeshProUGUI>();
+        //        highscoreText.text = "High Score: " + Mathf.Round(highscoreCounterNumber);
+        //    }
+            
+        //}
     }
 
     public void OnGameStateSwitch()
@@ -187,6 +211,11 @@ public class GameState : MonoBehaviour
 
     public void StartRoundOne()
     {
+        //reset tutorial
+        TutorialOne script = tutorialOne.GetComponent<TutorialOne>();
+        script.buttonClicked = false;
+        script.bugToDestroy.SetActive(true);
+
         tutorialOne.SetActive(false);
         currentGameState = GameStates.roundOne;
 
@@ -204,6 +233,11 @@ public class GameState : MonoBehaviour
 
     public void StartRoundTwo()
     {
+        //reset tutorial
+        TutorialTwo script = tutorialTwo.GetComponent<TutorialTwo>();
+        script.slider.value = 0;
+        script.pressedKey.SetActive(true);
+
         //turn normal keybaord back on
         inputScriptHolder.SetActive(true);
 
@@ -224,6 +258,8 @@ public class GameState : MonoBehaviour
     public void StartRoundFour()
     {
         transitionFour.SetActive(false);
+        highScoreCounter.SetActive(true);
+        currentScoreCounter.SetActive(true);
         currentGameState = GameStates.roundFour;
 
         OnGameStateSwitch();
@@ -231,6 +267,8 @@ public class GameState : MonoBehaviour
 
     public void ReturningFromFailState()
     {
+        audioScript.PlayMusic(audioScript.attackOfTheLittleGuys);
+
         failState.SetActive(false);
         transitionNumber--;
         currentGameState = GameStates.transition;
@@ -239,6 +277,8 @@ public class GameState : MonoBehaviour
 
     public void RestartingGame()
     {
+        audioScript.PlayMusic(audioScript.attackOfTheLittleGuys);
+
         failState.SetActive(false);
         currentGameState = GameStates.intro;
         transitionNumber = 1;
