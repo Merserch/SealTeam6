@@ -41,7 +41,7 @@ AudioSource:
   m_GameObject: {fileID: 2991039516834606102}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -5757060372565678044, guid: 77d39c9276c033441a7d8a6340e4537c, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
@@ -178,6 +178,8 @@ MonoBehaviour:
   musicSource: {fileID: 6409986179300874978}
   SFXSource: {fileID: 8174178763052577762}
   attackOfTheLittleGuys: {fileID: 8300000, guid: d318d440d072c994eae5d8dc2ac7a190, type: 3}
+  theFateOfTheBoard: {fileID: 0}
+  failOutro: {fileID: 0}
   screamChance: 22
   screams:
   - {fileID: 8300000, guid: eaf0c1defb7bc69499450fac834a335c, type: 3}
@@ -245,7 +247,7 @@ AudioSource:
   m_GameObject: {fileID: 6609559130027159978}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -2272471000065800284, guid: 77d39c9276c033441a7d8a6340e4537c, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
