@@ -4,12 +4,17 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class AudioManager : MonoBehaviour
 {
     [Header("=======AUDIO SOURCES========")]
     [SerializeField] private AudioSource musicSource;
     [SerializeField] private AudioSource SFXSource;
+    [SerializeField] private AudioMixer audioMixer;
+
+
+
 
 
     private Coroutine musicRoutine;
@@ -33,19 +38,28 @@ public class AudioManager : MonoBehaviour
 
     public static AudioManager Instance { get; private set; }
 
+    private float musicVolume;
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
             return;
-
-            //Instance = this;
         }
+
+        Instance = this;
+        musicVolume = musicSource.volume;
     }
 
     private void Start()
     {
+        //// Hook up the listener via code (or do this in the Inspector's OnValueChanged event)
+        //volumeSlider.onValueChanged.AddListener(SetVolume);
+
+        //// Initialize mixer volume to match the slider's starting value
+        //SetVolume(volumeSlider.value);
+
         PlayMusic(attackOfTheLittleGuys);
     }
 
@@ -64,7 +78,7 @@ public class AudioManager : MonoBehaviour
     // PlayMusic(theFateOfTheBoard);        -------   On failing, it will automagically play the additional outro once
 
 
-    public void PlayMusic(AudioClip clip, float volume = 1f, float fadeTime = 0.3f)
+    public void PlayMusic(AudioClip clip, float fadeTime = 0.3f)
     {
         if (musicSource.clip == clip)
             return;
@@ -74,18 +88,17 @@ public class AudioManager : MonoBehaviour
 
         if (musicRoutine != null)
             StopCoroutine(musicRoutine);
-        musicRoutine = StartCoroutine(PlayMusicRoutine(clip, volume, fadeTime));
+        musicRoutine = StartCoroutine(PlayMusicRoutine(clip, fadeTime));
     }
 
-    private IEnumerator PlayMusicRoutine(AudioClip clip, float volume, float fadeTime)
+    private IEnumerator PlayMusicRoutine(AudioClip clip, float fadeTime)
     {
         yield return Fade(0, fadeTime);
 
         musicSource.clip = clip;
-        musicSource.volume = volume;
         musicSource.Play();
 
-        yield return Fade(volume, fadeTime);
+        yield return Fade(musicVolume, fadeTime);
     }
 
     private IEnumerator Fade(float target, float duration)
@@ -175,5 +188,16 @@ public class AudioManager : MonoBehaviour
     {
         SFXSource.PlayOneShot(failOutro);
     }    
+ 
     
+
+    //========= VOLUME CONTROL ======== 
+    //    Used by the sliders in menu
+
+    //public void UpdateMaster()
+    //{
+    //    // Convert linear slider value (0.0001 to 1) to logarithmic decibels (-80dB to 0dB)
+    //    //float dB = Mathf.Log10(Mathf.Clamp(sliderValue, 0.0001f, 1f)) * 20f;
+    //    //audioMixer.SetFloat(exposedParameterName, dB);
+    //}
 }

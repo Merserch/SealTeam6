@@ -177,6 +177,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   musicSource: {fileID: 6409986179300874978}
   SFXSource: {fileID: 8174178763052577762}
+  audioMixer: {fileID: 24100000, guid: 77d39c9276c033441a7d8a6340e4537c, type: 2}
   attackOfTheLittleGuys: {fileID: 8300000, guid: d318d440d072c994eae5d8dc2ac7a190, type: 3}
   theFateOfTheBoard: {fileID: 8300000, guid: 65802e0253b8e624f9796369a285eefb, type: 3}
   failOutro: {fileID: 8300000, guid: f726e6d7d6fe90a4db7b00550d09acaa, type: 3}
