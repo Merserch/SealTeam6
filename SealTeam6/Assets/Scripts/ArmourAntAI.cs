@@ -6,6 +6,11 @@ public class ArmourAntAI : MonoBehaviour
 {
     public float baseSpeed;
 
+    public float minTimeUntilAttack;
+    public float maxTimeUntilAttack;
+    private float timeUntilAttack;
+    private float timeSinceSpawnIn;
+
     private enum bugState { walking, idle }
     private bugState currentBugState;
 
@@ -15,16 +20,20 @@ public class ArmourAntAI : MonoBehaviour
 
     public Sprite armourBugInjured;
     public GameObject squishArmourBugPrefab;
+    public GameObject deadSprite;
 
     private int armourBugLife = 2;
 
     public AudioManager audioScript;
+    public InputTracker inputScript;
 
     void Start()
     {
         currentBugState = bugState.walking;
         OnBugStateSwitch();
 
+        timeUntilAttack = Random.Range(minTimeUntilAttack, maxTimeUntilAttack);
+        timeSinceSpawnIn = 0;
     }
 
     // Update is called once per frame
@@ -63,6 +72,14 @@ public class ArmourAntAI : MonoBehaviour
 
         }
 
+        //ATTACKING
+        timeSinceSpawnIn += Time.deltaTime;
+        if (timeSinceSpawnIn > timeUntilAttack)
+        {
+            //do attack
+            Attack();
+            timeSinceSpawnIn = 0;
+        }
 
     }
 
@@ -93,19 +110,25 @@ public class ArmourAntAI : MonoBehaviour
         //do something
         armourBugLife--;
         SpriteRenderer armourSR = GetComponent<SpriteRenderer>();
+
         if (armourBugLife == 1)
         {
             armourSR.sprite = armourBugInjured;
             baseSpeed += baseSpeed + 2;
+
+            //make them invinsible for a second or two
+            StartCoroutine(invinsibleTimer());
         }
         if (armourBugLife == 0)
         {
             Instantiate(squishArmourBugPrefab, transform.position, Quaternion.identity);
+            Instantiate(deadSprite, transform.position, Quaternion.identity);
+            audioScript.SFXSquish();
+            Destroy(gameObject);
         }
 
-        audioScript.SFXSquish();
+        Debug.Log("armour bug life = " + armourBugLife);
 
-        Destroy(gameObject);
     }
 
     Vector2 ChooseRandomPoint(Vector2 moveToPoint)
@@ -145,6 +168,34 @@ public class ArmourAntAI : MonoBehaviour
         //debug for clearity
         //Debug.Log("idle timer ended");
         yield return null;
+    }
+
+    public IEnumerator invinsibleTimer()
+    {
+        Collider2D armourBugCollider = GetComponent<Collider2D>();
+        armourBugCollider.enabled = false;
+        yield return new WaitForSeconds(1);
+        armourBugCollider.enabled = true;
+    }
+
+    public void Attack()
+    {
+        float closestKey = float.PositiveInfinity;
+        int closestKeyIndex = inputScript.keys.Length + 1;
+        //find closest key, injure it
+        for (int i = 0; i < inputScript.keys.Length; i++)
+        {
+            float thisKeysDistance = Vector2.Distance(transform.position, inputScript.keys[i].transform.position);
+            if (thisKeysDistance < closestKey)
+            {
+                closestKey = thisKeysDistance;
+                closestKeyIndex = i;
+            }
+        }
+
+        IndKeysScript keyToDestroyScript = inputScript.keys[closestKeyIndex].GetComponent<IndKeysScript>();
+        keyToDestroyScript.keyState = IndKeysScript.indKeyState.injured;
+        keyToDestroyScript.SpawnCrusher();
     }
 
 }

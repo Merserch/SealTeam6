@@ -8,6 +8,7 @@ public class RoundController : MonoBehaviour
 {
     [Header("Scripts Needed")]
     public AudioManager audioScript;
+    public InputTracker inputScript;
 
     //list and arraylist
     [Header("List of all bugs")]
@@ -103,6 +104,9 @@ public class RoundController : MonoBehaviour
             if (bugs.Count == 0) //all bugs have been destroyed
             {
                 Debug.Log("all bugs are dead");
+
+                //add a few second gap here with coroutine  (maybe particle effects too?)
+
                 gameStateScript.currentGameState = GameState.GameStates.transition;
                 gameStateScript.OnGameStateSwitch();
             }
@@ -183,6 +187,7 @@ public class RoundController : MonoBehaviour
                 GameObject spawnedBug = Instantiate(defaultBug, spawnLocations[defaultBugSpawnPos].transform.position, Quaternion.identity);
                 AntAI spawnedBugScript = spawnedBug.GetComponent<AntAI>();
                 spawnedBugScript.audioScript = audioScript;
+                spawnedBugScript.inputScript = inputScript;
 
                 bugs.Add(spawnedBug);
             }
@@ -195,6 +200,7 @@ public class RoundController : MonoBehaviour
                 GameObject spawnedArmourBug = Instantiate(armourBug, spawnLocations[defaultBugSpawnPos].transform.position, Quaternion.identity);
                 ArmourAntAI spawnedBugScript = spawnedArmourBug.GetComponent<ArmourAntAI>();
                 spawnedBugScript.audioScript = audioScript;
+                spawnedBugScript.inputScript = inputScript;
 
                 bugs.Add(spawnedArmourBug);
             }
