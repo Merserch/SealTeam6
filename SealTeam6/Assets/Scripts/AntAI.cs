@@ -7,8 +7,8 @@ public class AntAI : MonoBehaviour
     public float baseSpeed;
 
     //controlled by RoundController
-    [HideInInspector]public float minTimeUntilAttack;
-    [HideInInspector]public float maxTimeUntilAttack;
+    public float minTimeUntilAttack;
+    public float maxTimeUntilAttack;
 
     private float timeUntilAttack;
     private float timeSinceSpawnIn;
@@ -27,6 +27,7 @@ public class AntAI : MonoBehaviour
     //Scripts the bug will use
     public AudioManager audioScript;
     public InputTracker inputScript;
+    public RoundController roundControllerScript;
 
     void Start()
     {
@@ -173,6 +174,7 @@ public class AntAI : MonoBehaviour
                 }
             }
         }
+        roundControllerScript.destroyedKeys++;
 
         audioScript.PlayEating();
 

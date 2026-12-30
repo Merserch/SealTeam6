@@ -87,9 +87,7 @@ public class IndKeysScript : MonoBehaviour
                 reparingSlider.value = 0;
                 injuredKey.SetActive(true);
 
-                //tell roundcontroller that this key is injured
-                //round controller . destroyedKeys ++
-                roundControllerScript.destroyedKeys++;
+                //injured keys will be added in antAi scripts attack
                 break;
         }
 

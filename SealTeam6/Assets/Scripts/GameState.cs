@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GameState : MonoBehaviour
 {
@@ -7,18 +8,24 @@ public class GameState : MonoBehaviour
 
     [Header("GameObjects that will become visible at the designated time")]
     public GameObject playerUI;
+    public GameObject failState;
     public GameObject introduction;
     public GameObject transitionOne;
     public GameObject transitionTwo;
     public GameObject transitionThree;
+    public GameObject transitionFour;
+
+
+    [Header("The Tutorials")]
+    public GameObject tutorialOne;
+    public GameObject tutorialTwo;
+    public GameObject inputScriptHolder;
 
     int transitionNumber;
 
-    int introductionNumber;
-
     [HideInInspector] public enum GameStates
     {
-        intro, transition, failState, roundOne, roundTwo, roundThree
+        intro, transition, failState, roundOne, roundTwo, roundThree, roundFour
     }
 
     [HideInInspector] public GameStates currentGameState;
@@ -29,14 +36,7 @@ public class GameState : MonoBehaviour
 
         OnGameStateSwitch();
 
-        introductionNumber = 0;
-        transitionNumber = 0;
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-
+        transitionNumber = 1;
     }
 
     public void OnGameStateSwitch()
@@ -47,19 +47,10 @@ public class GameState : MonoBehaviour
                 //turn off the round controller
                 RoundControllerGameObject.SetActive(false);
                 playerUI.SetActive(false);
-                introductionNumber++;
 
-                if (introductionNumber == 1)
-                {
-                    //The games StartScreen
-                    introduction.SetActive(true);
-                }
-                else if (introductionNumber == 2)
-                {
-                    //this will be a tutorial how to play
-
-                    
-                }
+                //The games StartScreen
+                introduction.SetActive(true);
+                
                 break;
 
             case GameStates.transition:
@@ -67,9 +58,8 @@ public class GameState : MonoBehaviour
                 RoundControllerGameObject.SetActive(false);
                 playerUI.SetActive(false);
 
-                //Transitional phases
-                transitionNumber++;
-                if (transitionNumber == 1) //FIRST transtition
+                
+                if (transitionNumber == 1) //FIRST transtition introducing how to squish bugs
                 {
                     //end the introduction
                     introduction.SetActive(false);
@@ -77,32 +67,47 @@ public class GameState : MonoBehaviour
                     //set transition one to true
                     transitionOne.SetActive(true);
 
+                    transitionNumber = 2;
                 }
-                else if (transitionNumber == 2) //SECOND transition
+                else if (transitionNumber == 2) //SECOND transition introducing reparing keys
                 {
                     //set transition one to true
                     transitionTwo.SetActive(true);
 
                     //turn off round controller
                     RoundControllerGameObject.SetActive(false);
+
+                    transitionNumber = 3;
                 }
-                else if (transitionNumber == 3) //THIRD transition
+                else if (transitionNumber == 3) //THIRD transition introducing armour bug
                 {
                     //set transition one to true
                     transitionThree.SetActive(true);
 
                     //turn off round controller
                     RoundControllerGameObject.SetActive(false);
+
+                    transitionNumber = 4;
+                }
+                else if (transitionNumber == 4) //transition from round 3 to 4. The infinite Round
+                {
+                    //set transition one to true
+                    transitionFour.SetActive(true);
+
+                    //turn off round controller
+                    RoundControllerGameObject.SetActive(false);
+
                 }
 
-                    break;
+                break;
 
             case GameStates.failState:
                 //turn off the round controller
                 RoundControllerGameObject.SetActive(false);
-                playerUI.SetActive(false ); 
+                playerUI.SetActive(false);
 
                 //What happends when you fail
+                failState.SetActive(true);
 
                 break;
 
@@ -145,6 +150,19 @@ public class GameState : MonoBehaviour
      
 
                 break;
+
+            case GameStates.roundFour: //the games Fourth round
+                //turn ON the round controller
+                RoundControllerGameObject.SetActive(true);
+                playerUI.SetActive(true);
+
+                //turn OFF transition Three
+                transitionThree.SetActive(false);
+
+                RoundControllerOnRoundStart(); //triggers Round controller to check GameStates enum
+
+
+                break;
         }
     }
 
@@ -161,15 +179,35 @@ public class GameState : MonoBehaviour
         OnGameStateSwitch();
     }
 
+    public void ToTutorialOne()
+    {
+        transitionOne.SetActive(false);
+        tutorialOne.SetActive(true);
+    }
+
     public void StartRoundOne()
     {
+        tutorialOne.SetActive(false);
         currentGameState = GameStates.roundOne;
 
         OnGameStateSwitch();
     }
 
+    public void ToTutorialTwo()
+    {
+        //turn off keyboard?
+        inputScriptHolder.SetActive(false);
+
+        transitionTwo.SetActive(false);
+        tutorialTwo.SetActive(true);
+    }
+
     public void StartRoundTwo()
     {
+        //turn normal keybaord back on
+        inputScriptHolder.SetActive(true);
+
+        tutorialTwo.SetActive(false);
         currentGameState = GameStates.roundTwo;
 
         OnGameStateSwitch();
@@ -177,7 +215,33 @@ public class GameState : MonoBehaviour
 
     public void StartRoundThree()
     {
+        transitionThree.SetActive(false);
         currentGameState = GameStates.roundThree;
+
+        OnGameStateSwitch();
+    }
+
+    public void StartRoundFour()
+    {
+        transitionFour.SetActive(false);
+        currentGameState = GameStates.roundFour;
+
+        OnGameStateSwitch();
+    }
+
+    public void ReturningFromFailState()
+    {
+        failState.SetActive(false);
+        transitionNumber--;
+        currentGameState = GameStates.transition;
+        OnGameStateSwitch();
+    }
+
+    public void RestartingGame()
+    {
+        failState.SetActive(false);
+        currentGameState = GameStates.intro;
+        transitionNumber = 1;
 
         OnGameStateSwitch();
     }

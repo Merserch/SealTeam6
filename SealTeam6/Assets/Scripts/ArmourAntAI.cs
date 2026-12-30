@@ -26,6 +26,7 @@ public class ArmourAntAI : MonoBehaviour
 
     public AudioManager audioScript;
     public InputTracker inputScript;
+    public RoundController roundControllerScript;
 
     void Start()
     {
@@ -192,16 +193,24 @@ public class ArmourAntAI : MonoBehaviour
     {
         float closestKey = float.PositiveInfinity;
         int closestKeyIndex = inputScript.keys.Length + 1;
+
+
         //find closest key, injure it
         for (int i = 0; i < inputScript.keys.Length; i++)
         {
-            float thisKeysDistance = Vector2.Distance(transform.position, inputScript.keys[i].transform.position);
-            if (thisKeysDistance < closestKey)
+            IndKeysScript indexedKeyScript = inputScript.keys[i].GetComponent<IndKeysScript>();
+
+            if (indexedKeyScript.keyState == IndKeysScript.indKeyState.healthy)
             {
-                closestKey = thisKeysDistance;
-                closestKeyIndex = i;
+                float thisKeysDistance = Vector2.Distance(transform.position, inputScript.keys[i].transform.position);
+                if (thisKeysDistance < closestKey)
+                {
+                    closestKey = thisKeysDistance;
+                    closestKeyIndex = i;
+                }
             }
         }
+        roundControllerScript.destroyedKeys++;
 
         audioScript.PlayEating();
 
@@ -209,5 +218,4 @@ public class ArmourAntAI : MonoBehaviour
         keyToDestroyScript.keyState = IndKeysScript.indKeyState.injured;
         keyToDestroyScript.SpawnCrusher();
     }
-
 }
