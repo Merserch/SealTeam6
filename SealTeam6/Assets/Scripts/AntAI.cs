@@ -6,8 +6,10 @@ public class AntAI : MonoBehaviour
 {
     public float baseSpeed;
 
+    //controlled by RoundController
     public float minTimeUntilAttack;
     public float maxTimeUntilAttack;
+
     private float timeUntilAttack;
     private float timeSinceSpawnIn;
 
@@ -18,11 +20,14 @@ public class AntAI : MonoBehaviour
 
     public float idleTime;
 
+    //sprite changers
     public GameObject squishDefaultBugPrefab;
     public GameObject deadSprite;
 
+    //Scripts the bug will use
     public AudioManager audioScript;
     public InputTracker inputScript;
+    public RoundController roundControllerScript;
 
     void Start()
     {
@@ -68,7 +73,7 @@ public class AntAI : MonoBehaviour
         }
 
         //ATTACKING
-        timeSinceSpawnIn += Time.deltaTime;
+        timeSinceSpawnIn += 1 * Time.deltaTime;
         if (timeSinceSpawnIn > timeUntilAttack)
         {
             //do attack
@@ -152,16 +157,26 @@ public class AntAI : MonoBehaviour
     {
         float closestKey = float.PositiveInfinity;
         int closestKeyIndex = inputScript.keys.Length + 1;
+
+
         //find closest key, injure it
         for (int i = 0; i < inputScript.keys.Length; i++)
         {
-            float thisKeysDistance = Vector2.Distance(transform.position, inputScript.keys[i].transform.position);
-            if (thisKeysDistance < closestKey)
+            IndKeysScript indexedKeyScript = inputScript.keys[i].GetComponent<IndKeysScript>();
+
+            if (indexedKeyScript.keyState == IndKeysScript.indKeyState.healthy)
             {
-                closestKey = thisKeysDistance;
-                closestKeyIndex = i;
+                float thisKeysDistance = Vector2.Distance(transform.position, inputScript.keys[i].transform.position);
+                if (thisKeysDistance < closestKey)
+                {
+                    closestKey = thisKeysDistance;
+                    closestKeyIndex = i;
+                }
             }
         }
+        roundControllerScript.destroyedKeys++;
+
+        audioScript.PlayEating();
 
         IndKeysScript keyToDestroyScript = inputScript.keys[closestKeyIndex].GetComponent<IndKeysScript>();
         keyToDestroyScript.keyState = IndKeysScript.indKeyState.injured;

@@ -8,7 +8,7 @@ public class IndKeysScript : MonoBehaviour
 
     public GameObject crushPrefab;
 
-    [Header("The Sprite of tha falling Key")]
+    [Header("The Sprite of the falling Key")]
     public Sprite keycap;
 
     private PressedKey fallingKeyScript;
@@ -19,6 +19,10 @@ public class IndKeysScript : MonoBehaviour
     private bool keyIsInjured;
 
     public Slider reparingSlider;
+
+    public RoundController roundControllerScript;
+
+    public GameObject reparingAnimation;
 
     [HideInInspector] public enum indKeyState{healthy, injured}
      public indKeyState keyState;
@@ -38,14 +42,19 @@ public class IndKeysScript : MonoBehaviour
         //healing the key
         if (keyIsInjured && Keyboard.current[keyTrigger].isPressed)
         {
-            reparingSlider.value += 1.5f * Time.deltaTime;
+            reparingSlider.value += 1 * Time.deltaTime;
+            reparingAnimation.SetActive(true);
 
             if (reparingSlider.value >= reparingSlider.maxValue)
             {
+                reparingAnimation.SetActive(false);
                 injuredKey.SetActive(false);
                 keyState = indKeyState.healthy;
                 keyIsInjured = false;
                 reparingSlider.value = 0;
+
+                //round controller . destroyedKeys --
+                roundControllerScript.destroyedKeys--;
             }
         }
     }
@@ -77,6 +86,8 @@ public class IndKeysScript : MonoBehaviour
                 keyIsInjured = true;
                 reparingSlider.value = 0;
                 injuredKey.SetActive(true);
+
+                //injured keys will be added in antAi scripts attack
                 break;
         }
 
