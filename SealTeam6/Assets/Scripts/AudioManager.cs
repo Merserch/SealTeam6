@@ -16,6 +16,10 @@ public class AudioManager : MonoBehaviour
 
     [Header("=======MUSIC========")]
     public AudioClip attackOfTheLittleGuys;
+    public AudioClip theFateOfTheBoard;
+
+    [Header("=======CLIPS========")]
+    public AudioClip failOutro;
 
     [Header("=======SFX========")]
     [Range(0, 100)]
@@ -42,11 +46,7 @@ public class AudioManager : MonoBehaviour
 
     private void Start()
     {
-        musicSource.clip = attackOfTheLittleGuys;
-        musicSource.Play();
-
-        Debug.Log("Playing " + musicSource.clip.name);
-        Debug.Log("Volume is set to " + musicSource.volume);
+        PlayMusic(attackOfTheLittleGuys);
     }
 
     private void OnDestroy()
@@ -57,10 +57,20 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-    public void PlayMusic(AudioClip clip, float volume = 1f, float fadeTime = 0.5f)
+
+
+    //Anywhere you want to start music, that would be at the start of round and when fail state is reached, use...
+    // PlayMusic(attackOfTheLittleGuys);    -------   Start (already in this script), when the fail state is reset
+    // PlayMusic(theFateOfTheBoard);        -------   On failing, it will automagically play the additional outro once
+
+
+    public void PlayMusic(AudioClip clip, float volume = 1f, float fadeTime = 0.3f)
     {
         if (musicSource.clip == clip)
             return;
+
+        if (clip == theFateOfTheBoard)
+            SFXSource.PlayOneShot(failOutro);   //automagic 
 
         if (musicRoutine != null)
             StopCoroutine(musicRoutine);
@@ -69,37 +79,66 @@ public class AudioManager : MonoBehaviour
 
     private IEnumerator PlayMusicRoutine(AudioClip clip, float volume, float fadeTime)
     {
+        yield return Fade(0, fadeTime);
+
         musicSource.clip = clip;
+        musicSource.volume = volume;
         musicSource.Play();
 
-        yield break;
+        yield return Fade(volume, fadeTime);
     }
 
-    public void PlaySFX(AudioClip clip)
+    private IEnumerator Fade(float target, float duration)
     {
-        SFXSource.PlayOneShot(clip);
+        float start = musicSource.volume;
+        float time = 0;
+
+        while (time < duration)
+        {
+            time += Time.deltaTime;
+            musicSource.volume = Mathf.Lerp(start, target, time / duration);
+            yield return null;
+        }
     }
 
 
-    //private void Update()
-    //{
-    //    if(Keyboard.current.aKey.wasPressedThisFrame)
-    //    {
-    //        int check = Random.Range(0, 100);
-    //        if (check <= screamChance)
-    //        {
-    //            Debug.Log("I rolled for a scream!");
-    //            PlayScream();
+    private void Update()                                       //EVERYTHING IN UPDATE IS JUST FOR TESTING
+    {
+        if (Keyboard.current.aKey.wasPressedThisFrame)
+        {
+            int check = Random.Range(0, 100);
+            if (check <= screamChance)
+            {
+                Debug.Log("I rolled for a scream!");
+                PlayScream();
 
-    //        } else
-    //        {
-    //            Debug.Log("I rolled for a crush!");
-    //            PlayCrush();
-    //        }
-            
-    //    }
-    //}
+            }
+            else
+            {
+                Debug.Log("I rolled for a crush!");
+                PlayCrush();
+            }
 
+        }
+
+        if (Keyboard.current.sKey.wasPressedThisFrame)
+        {
+            if (musicSource.clip == attackOfTheLittleGuys)
+            {
+                PlayMusic(theFateOfTheBoard);
+            }
+            else
+            {
+                PlayMusic(attackOfTheLittleGuys);
+            }
+        }
+        if (Keyboard.current.dKey.wasPressedThisFrame)
+        {
+            PlayFailure();
+        }
+    }
+
+    //=======SFX LIBRARY=========
     public void SFXSquish()
     {
         int check = Random.Range(0, 100);
@@ -115,7 +154,6 @@ public class AudioManager : MonoBehaviour
             PlayCrush();
         }
     }
-
     private void PlayCrush()
     {
         Debug.Log("Play a crush!");
@@ -132,4 +170,10 @@ public class AudioManager : MonoBehaviour
         int index = Random.Range(0, eatings.Count);
         SFXSource.PlayOneShot(eatings[index]);
     }
+
+    public void PlayFailure()
+    {
+        SFXSource.PlayOneShot(failOutro);
+    }    
+    
 }
